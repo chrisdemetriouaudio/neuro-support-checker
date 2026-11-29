@@ -1,5 +1,5 @@
 {
-  "extractDate": "2026-11-28",
+  "extractDate": "2026-11-29",
   "entries": {
     "205244": {
       "number": "205244",
@@ -3067,7 +3067,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-01-31",
+      "lastAccounts": "2026-01-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
