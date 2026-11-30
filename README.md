@@ -61,3 +61,7 @@ npm run checks   # visit every site and rewrite the outputs
 ## How this was built
 
 I design the solution and direct AI coding tools to build it. I test it, and nothing ships until I sign it off.
+
+## Licence
+
+Shared for viewing. © 2026 Chris Demetriou. All rights reserved. You're welcome to read the code. Please ask before you reuse it.
