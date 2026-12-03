@@ -9442,5 +9442,23 @@
     "by": "automatic triage",
     "date": "2026-11-28",
     "reason": "the condition is what its description is about; offers support, advice, groups or activities; kept after reading the description (Claude (read the description), 18 Oct 2026)"
+  },
+  "oscr:SC003095": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-03",
+    "reason": "offers support, advice, groups or activities"
+  },
+  "ccew:1180100": {
+    "decision": "added",
+    "by": "automatic triage",
+    "date": "2026-12-03",
+    "reason": "named for autism; the condition is what its description is about; offers support, advice, groups or activities"
+  },
+  "ccew:1219444": {
+    "decision": "added",
+    "by": "automatic triage",
+    "date": "2026-12-03",
+    "reason": "the condition is what its description is about; offers support, advice, groups or activities"
   }
 }

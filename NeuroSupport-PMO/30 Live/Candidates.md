@@ -1,20 +1,21 @@
 ---
 title: Candidates
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 464 possible organisations on 2 Dec 2026, from the charity registers of all 4 nations.
-> **Named for a condition:** 134. The rest mention one in their description.
+> **Found:** 463 possible organisations on 3 Dec 2026, from the charity registers of all 4 nations.
+> **Named for a condition:** 133. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
-> 🔴 **Could not read:** Scotland, England and Wales. Those nations may be missing.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 2 Dec 2026
+## 🆕 New on 3 Dec 2026
 
-- Nothing was added automatically.
+**Added to the directory automatically (2):** named for a condition, with a working website.
+- ✅ AUTISM SUPPORT ALLERDALE AND COPELAND (England): autism
+- ✅ ITSOLIVIASWORLDUK (England, Wales): autism
 
 - No new ones still settling.
 
@@ -27,7 +28,7 @@ updated: 2026-12-02
 | OCD | 1 | 1 | 0 | 0 |
 | Tourette syndrome | 0 | 0 | 0 | 2 |
 | Williams syndrome | 0 | 0 | 0 | 1 |
-| autism | 97 | 23 | 19 | 11 |
+| autism | 96 | 23 | 19 | 11 |
 | brain injury | 13 | 1 | 7 | 1 |
 | dyscalculia | 2 | 1 | 0 | 0 |
 | dyslexia | 22 | 5 | 2 | 0 |
@@ -35,7 +36,7 @@ updated: 2026-12-02
 | learning disability | 207 | 30 | 51 | 2 |
 | neurodiversity | 9 | 6 | 6 | 3 |
 | sensory processing | 1 | 0 | 0 | 0 |
-| **All** | **345** | **65** | **82** | **24** |
+| **All** | **344** | **65** | **82** | **24** |
 
 An organisation can count under more than one condition and more than one nation.
 
