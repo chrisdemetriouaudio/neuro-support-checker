@@ -1,21 +1,19 @@
 ---
 title: Candidates
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 463 possible organisations on 3 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 463 possible organisations on 4 Dec 2026, from the charity registers of all 4 nations.
 > **Named for a condition:** 133. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 3 Dec 2026
+## 🆕 New on 4 Dec 2026
 
-**Added to the directory automatically (2):** named for a condition, with a working website.
-- ✅ AUTISM SUPPORT ALLERDALE AND COPELAND (England): autism
-- ✅ ITSOLIVIASWORLDUK (England, Wales): autism
+- Nothing was added automatically.
 
 - No new ones still settling.
 

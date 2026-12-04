@@ -9460,5 +9460,11 @@
     "by": "automatic triage",
     "date": "2026-12-03",
     "reason": "the condition is what its description is about; offers support, advice, groups or activities"
+  },
+  "oscr:SC035363": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-04",
+    "reason": "offers support, advice, groups or activities"
   }
 }
