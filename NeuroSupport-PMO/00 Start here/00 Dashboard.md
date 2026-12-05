@@ -14,14 +14,14 @@ updated: 2026-10-18
 
 <!-- live:start -->
 > [!info] Live (updated by the daily check)
-> **Last check:** 4 Dec 2026.
-> **To review:** 28. See [[Live status]].
-> **Fine:** 892 · **Closed:** 4 · **Average score:** 98 out of 100
+> **Last check:** 5 Dec 2026.
+> **To review:** 30. See [[Live status]].
+> **Fine:** 890 · **Closed:** 4 · **Average score:** 98 out of 100
 <!-- live:end -->
 
 <!-- candidates:start -->
 > [!info] New organisations (decided automatically every morning)
-> **4 Dec 2026:** added 0 · turned away 1 · parked 12.
+> **5 Dec 2026:** added 0 · turned away 0 · parked 13.
 > **Still settling:** 0 (websites being retried, or found in the last 7 days) · **Parked in total:** 178. Nothing here needs you.
 <!-- candidates:end -->
 
