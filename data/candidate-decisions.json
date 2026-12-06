@@ -9466,5 +9466,11 @@
     "by": "automatic triage",
     "date": "2026-12-04",
     "reason": "offers support, advice, groups or activities"
+  },
+  "ccew:1220028": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-06",
+    "reason": "the condition is what its description is about; offers support, advice, groups or activities; gives grants rather than support; works overseas"
   }
 }
