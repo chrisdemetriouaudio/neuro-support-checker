@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:43:54.962Z",
+  "updated": "2026-12-07T19:42:02.973Z",
   "orgs": {
     "ambitious-about-autism": {
       "status": "Looks active",
@@ -1521,7 +1521,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -1590,22 +1590,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-08",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.autisticuk.org/",
-          "ms": 900,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home | Autistic UK CIC",
-          "etag": "W/\"2abd91a260cf533943474444bc1583a9\"",
-          "lastModified": null,
-          "notModified": true
-        },
         {
           "date": "2026-11-11",
           "reachable": true,
@@ -1803,6 +1787,21 @@
           "etag": "W/\"cfb535749678cdf719e8e1eccd9d57ae\"",
           "lastModified": null,
           "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.autisticuk.org/",
+          "ms": 392,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home | Autistic UK CIC",
+          "etag": "W/\"f28969083391ca4c2775e619e2154148\"",
+          "lastModified": null
         }
       ]
     },
@@ -2097,7 +2096,7 @@
         "Website down on 4 of the last 7 checks"
       ],
       "since": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 77,
       "signals": [
@@ -2166,21 +2165,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-14",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://nationalautistictaskforce.org.uk/",
-          "ms": 1168,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "National Autistic Taskforce &#8211; Bolder Voices, Better Practice",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-15",
           "reachable": true,
@@ -2367,6 +2351,21 @@
           "httpStatus": 200,
           "finalUrl": "https://nationalautistictaskforce.org.uk/",
           "ms": 1844,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "National Autistic Taskforce &#8211; Bolder Voices, Better Practice",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://nationalautistictaskforce.org.uk/",
+          "ms": 1829,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -3012,7 +3011,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1120898 is in administration (register of 6 Dec 2026)",
+          "detail": "Charity 1120898 is in administration (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -4825,7 +4824,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1058352 is marked insolvent (register of 6 Dec 2026)",
+          "detail": "Charity 1058352 is marked insolvent (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -14681,7 +14680,7 @@
         "Proof: Removed from the charity register on 19 Nov 2026"
       ],
       "since": "2026-11-20",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": true,
       "score": 0,
       "signals": [
@@ -14751,21 +14750,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.adhdliberty.org/",
-          "ms": 1243,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "ADHD LIBERTY - ADHD Liberty Worldwide",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -14958,6 +14942,21 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": "ADHD LIBERTY - ADHD Liberty Worldwide",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 202,
+          "finalUrl": "https://www.adhdliberty.org/",
+          "ms": 450,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
           "etag": null,
           "lastModified": null
         }
@@ -18755,7 +18754,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -20132,7 +20131,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -20201,21 +20200,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.autismforward.org.uk/",
-          "ms": 990,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - Autism Forward",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -20408,6 +20392,21 @@
           "title": "Home - Autism Forward",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.autismforward.org.uk/",
+          "ms": 2399,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Autism Forward",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -20469,7 +20468,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -20754,7 +20753,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -21565,7 +21564,7 @@
         "Website down on 6 of the last 7 checks"
       ],
       "since": "2026-10-20",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 69,
       "signals": [
@@ -21619,7 +21618,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -21634,19 +21633,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 967,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -21811,6 +21797,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 202,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 227,
           "error": "Network",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -31605,7 +31604,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -31674,21 +31673,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.crested.org.uk/",
-          "ms": 756,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "CReSTeD",
-          "etag": "\"15e22e5-3a4c-6560a1c1d6d10-gzip\"",
-          "lastModified": "Tue, 07 Jul 2026 19:08:01 GMT"
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -31873,6 +31857,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.crested.org.uk/",
           "ms": 1385,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "CReSTeD",
+          "etag": "\"15e22e5-3a4c-6560a1c1d6d10-gzip\"",
+          "lastModified": "Tue, 07 Jul 2026 19:08:01 GMT"
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.crested.org.uk/",
+          "ms": 661,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -35902,7 +35901,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -35971,21 +35970,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-08",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.dsmig.org.uk/",
-          "ms": 730,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "DSMIG | Down Syndrome Medical Interest Group",
-          "etag": "\"3-1793968816;br\"",
-          "lastModified": null
-        },
         {
           "date": "2026-11-11",
           "reachable": true,
@@ -36182,6 +36166,21 @@
           "etag": "\"1950-1796137684;br\"",
           "lastModified": null,
           "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.dsmig.org.uk/",
+          "ms": 669,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "DSMIG | Down Syndrome Medical Interest Group",
+          "etag": "\"1-1796644668;br\"",
+          "lastModified": null
         }
       ]
     },
@@ -41405,7 +41404,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -41975,7 +41974,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -43349,10 +43348,10 @@
     "grooops-dyslexia-aware-counselling": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1168098 is dissolved (register of 6 Dec 2026)"
+        "Proof: Charity 1168098 is dissolved (register of 7 Dec 2026)"
       ],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": true,
       "score": 0,
       "signals": [
@@ -43407,7 +43406,7 @@
           "weight": 25,
           "level": "red",
           "provesClosure": true,
-          "detail": "Charity 1168098 is dissolved (register of 6 Dec 2026)",
+          "detail": "Charity 1168098 is dissolved (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -43422,21 +43421,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.grooops.org/",
-          "ms": 1247,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Dyslexia Aware Counselling in North London | Coaching, Training and Support | GroOops",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -43623,6 +43607,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.grooops.org/",
           "ms": 498,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Dyslexia Aware Counselling in North London | Coaching, Training and Support | GroOops",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.grooops.org/",
+          "ms": 433,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -45117,7 +45116,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -46839,7 +46838,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -48210,7 +48209,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-28",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -48279,19 +48278,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 11044,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -48476,6 +48462,21 @@
           "httpStatus": 200,
           "finalUrl": "https://headwaydevon.org.uk/",
           "ms": 3074,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Headway Devon",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://headwaydevon.org.uk/",
+          "ms": 2302,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -50787,7 +50788,7 @@
         "Web address not found on 7 of the last 7 checks"
       ],
       "since": "2026-10-22",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 69,
       "signals": [
@@ -50841,7 +50842,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -50856,19 +50857,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 627,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -51031,6 +51019,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 573,
+          "error": "DNS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 25,
           "error": "DNS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -51614,7 +51615,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -51683,21 +51684,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.headwaynorthwestlondon.org.uk/",
-          "ms": 1959,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Headway North West London (HNWL)",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -51882,6 +51868,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.headwaynorthwestlondon.org.uk/",
           "ms": 2632,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Headway North West London (HNWL)",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.headwaynorthwestlondon.org.uk/",
+          "ms": 727,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -57684,7 +57685,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -60263,7 +60264,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -61638,7 +61639,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-06",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -61657,7 +61658,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "amber",
-          "detail": "Website down on 2 of the last 7 checks",
+          "detail": "Website down on 1 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -61707,21 +61708,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-20",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.leedsautism.org.uk/",
-          "ms": 1226,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Leeds Autism Services",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -61892,6 +61878,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.leedsautism.org.uk/",
           "ms": 490,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Leeds Autism Services",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.leedsautism.org.uk/",
+          "ms": 794,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -63348,7 +63349,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -63417,21 +63418,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://adhdlincs.org/",
-          "ms": 12060,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "ADHD Lincs - Home | ADHD Support",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-06",
           "reachable": true,
@@ -63616,6 +63602,21 @@
           "httpStatus": 200,
           "finalUrl": "https://adhdlincs.org/",
           "ms": 5677,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "ADHD Lincs - Home | ADHD Support",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://adhdlincs.org/",
+          "ms": 5183,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -71101,7 +71102,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-06",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -71170,19 +71171,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 288,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -71345,6 +71333,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 427,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 194,
           "error": "Network",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -76002,7 +76003,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -78831,7 +78832,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -78900,21 +78901,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://snowflakeschool.org.uk/",
-          "ms": 5766,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Snowflake School &#8211; Improving the quality of family life",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -79099,6 +79085,21 @@
           "httpStatus": 200,
           "finalUrl": "https://snowflakeschool.org.uk/",
           "ms": 4355,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Snowflake School &#8211; Improving the quality of family life",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://snowflakeschool.org.uk/",
+          "ms": 2302,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -80840,7 +80841,7 @@
         "Website down on 5 of the last 7 checks"
       ],
       "since": "2026-11-13",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -80909,19 +80910,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 478,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -81088,6 +81076,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 443,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 190,
           "error": "Network",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -83109,7 +83110,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -83178,21 +83179,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "http://sailautism.org.uk/",
-          "ms": 3578,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Sail Autism &#8211; Supporting Autism In Lanarkshire",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -83377,6 +83363,21 @@
           "httpStatus": 200,
           "finalUrl": "http://sailautism.org.uk/",
           "ms": 3681,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Sail Autism &#8211; Supporting Autism In Lanarkshire",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "http://sailautism.org.uk/",
+          "ms": 2450,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -86550,7 +86551,7 @@
         "Proof: Removed from the charity register on 11 Nov 2026"
       ],
       "since": "2026-11-12",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": true,
       "score": 0,
       "signals": [
@@ -86620,22 +86621,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://birdcharity.org.uk/",
-          "ms": 868,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Top Online Casinos - Roulette Sites for UK Players",
-          "etag": "\"6afe11e8-f358\"",
-          "lastModified": "Wed, 18 Nov 2026 21:00:24 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -86829,6 +86814,22 @@
           "httpStatus": 304,
           "finalUrl": "https://birdcharity.org.uk/",
           "ms": 935,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Top Online Casinos - Roulette Sites for UK Players",
+          "etag": "\"6b1157fb-f671\"",
+          "lastModified": "Thu, 03 Dec 2026 11:52:27 GMT",
+          "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://birdcharity.org.uk/",
+          "ms": 659,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -89129,7 +89130,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -89198,21 +89199,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.hsga.org.uk/",
-          "ms": 2651,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "HSGA",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -89399,6 +89385,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.hsga.org.uk/",
           "ms": 3020,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "HSGA",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsga.org.uk/",
+          "ms": 1786,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -93720,7 +93721,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -93789,21 +93790,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://tripleaproject.org.uk/",
-          "ms": 2619,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Triple A Project - All About Autism",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -93988,6 +93974,21 @@
           "httpStatus": 200,
           "finalUrl": "https://tripleaproject.org.uk/",
           "ms": 2962,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Triple A Project - All About Autism",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://tripleaproject.org.uk/",
+          "ms": 1965,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -94288,7 +94289,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -94357,21 +94358,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://sportexceluk.org/",
-          "ms": 2519,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Sport Excel UK &#8211; Sport learning disability intellectual disability autism Down syndrome",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -94564,6 +94550,21 @@
           "title": "Sport Excel UK &#8211; Sport learning disability intellectual disability autism Down syndrome",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://sportexceluk.org/",
+          "ms": 823,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Sport Excel UK &#8211; Sport learning disability intellectual disability autism Down syndrome",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -94571,7 +94572,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -94640,21 +94641,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.visionbeyondautism.com/",
-          "ms": 1919,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Vision Beyond Autism Supporting individuals with autism or additional needs | VBA",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -94839,6 +94825,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.visionbeyondautism.com/",
           "ms": 2650,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Vision Beyond Autism Supporting individuals with autism or additional needs | VBA",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.visionbeyondautism.com/",
+          "ms": 1745,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -96866,7 +96867,7 @@
         "Website now goes to zigzagautismservices.com"
       ],
       "since": "2026-10-22",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 94,
       "signals": [
@@ -96935,21 +96936,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://zigzagautismservices.com/",
-          "ms": 2813,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "zigzagautismservices.com",
-          "title": "ZigZag Autism Services &#8211; Coming Soon",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -97136,6 +97122,21 @@
           "httpStatus": 200,
           "finalUrl": "https://zigzagautismservices.com/",
           "ms": 1926,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "zigzagautismservices.com",
+          "title": "ZigZag Autism Services &#8211; Coming Soon",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://zigzagautismservices.com/",
+          "ms": 633,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -99734,7 +99735,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -99803,21 +99804,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://accesstheatre.org/",
-          "ms": 3390,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Access Theatre",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -100002,6 +99988,21 @@
           "httpStatus": 200,
           "finalUrl": "https://accesstheatre.org/",
           "ms": 3852,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Access Theatre",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://accesstheatre.org/",
+          "ms": 1165,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -103155,7 +103156,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -103224,21 +103225,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.alexfoundation.org.uk/",
-          "ms": 2485,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Alex foundation",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -103423,6 +103409,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.alexfoundation.org.uk/",
           "ms": 4151,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Alex foundation",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.alexfoundation.org.uk/",
+          "ms": 1906,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -103725,7 +103726,7 @@
         "Website down on 3 of the last 7 checks"
       ],
       "since": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -103794,21 +103795,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://alwaysbeeyou.uk/",
-          "ms": 16829,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Always Bee You &#8211; Supporting adults with learning disabilities to achieve their potential",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -103987,6 +103973,21 @@
           "httpStatus": 200,
           "finalUrl": "https://alwaysbeeyou.uk/",
           "ms": 15291,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Always Bee You &#8211; Supporting adults with learning disabilities to achieve their potential",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://alwaysbeeyou.uk/",
+          "ms": 13568,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -111451,10 +111452,10 @@
     "bemix": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1205783 is in administration (register of 6 Dec 2026)"
+        "Proof: Charity 1205783 is in administration (register of 7 Dec 2026)"
       ],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 40,
       "signals": [
@@ -111508,7 +111509,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1205783 is in administration (register of 6 Dec 2026)",
+          "detail": "Charity 1205783 is in administration (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -111523,21 +111524,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.bemix.org/",
-          "ms": 365,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "bemix",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -111732,6 +111718,21 @@
           "title": "bemix",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.bemix.org/",
+          "ms": 262,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "bemix",
+          "etag": null,
+          "lastModified": "Mon, 07 Dec 2026 19:37:18 GMT"
         }
       ]
     },
@@ -119745,7 +119746,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -119814,21 +119815,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.carmarthenshirepeoplefirst.co.uk/",
-          "ms": 1933,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Carmarthenshire People First | Advocacy, Support and Training for adults with learning disabilities in Carmarthenshire.",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -120013,6 +119999,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.carmarthenshirepeoplefirst.co.uk/",
           "ms": 2833,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Carmarthenshire People First | Advocacy, Support and Training for adults with learning disabilities in Carmarthenshire.",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.carmarthenshirepeoplefirst.co.uk/",
+          "ms": 1384,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -121468,7 +121469,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -121478,7 +121479,7 @@
           "weight": 15,
           "strength": "strong",
           "level": "amber",
-          "detail": "Web address not found on 2 of the last 7 checks",
+          "detail": "Web address not found on 1 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -121537,21 +121538,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-08",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.celfogwmpas.org/",
-          "ms": 597,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Celf o Gwmpas",
-          "etag": "W/\"3d67076debeddc6e30f0940fc5f4c4ba\"",
-          "lastModified": null
-        },
         {
           "date": "2026-11-11",
           "reachable": true,
@@ -121734,6 +121720,22 @@
           "httpStatus": 304,
           "finalUrl": "https://www.celfogwmpas.org/",
           "ms": 799,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Celf o Gwmpas",
+          "etag": "W/\"eba9a4478a8fbe74606c8996ed6c8026\"",
+          "lastModified": null,
+          "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.celfogwmpas.org/",
+          "ms": 384,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -124686,7 +124688,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -125217,10 +125219,10 @@
     "community-connex-ltd": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 6 of the last 7 checks"
+        "Website down on 5 of the last 7 checks"
       ],
       "since": "2026-10-22",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -125239,7 +125241,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 6 of the last 7 checks",
+          "detail": "Website down on 5 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -125289,21 +125291,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": 418,
-          "finalUrl": "https://www.communityconnex.co.uk/",
-          "ms": 821,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "\"6af55ed9-34\"",
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -125497,6 +125484,21 @@
           "movedTo": null,
           "title": null,
           "etag": "\"6af55ed9-34\"",
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 202,
+          "finalUrl": "https://www.communityconnex.co.uk/",
+          "ms": 241,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
           "lastModified": null
         }
       ]
@@ -127238,7 +127240,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -127307,21 +127309,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://creativementors.org/",
-          "ms": 2279,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Creative Mentors Foundation",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -127514,6 +127501,21 @@
           "title": "Creative Mentors Foundation",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://creativementors.org/",
+          "ms": 1244,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Creative Mentors Foundation",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -127523,7 +127525,7 @@
         "Website now goes to topcasinosnogam.com"
       ],
       "since": "2026-11-20",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 81,
       "signals": [
@@ -127577,7 +127579,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -127592,21 +127594,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://topcasinosnogam.com/",
-          "ms": 1808,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "topcasinosnogam.com",
-          "title": "Non GamStop Casinos UK: Best Offshore Sites Compared",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -127793,6 +127780,21 @@
           "httpStatus": 200,
           "finalUrl": "https://topcasinosnogam.com/",
           "ms": 1961,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "topcasinosnogam.com",
+          "title": "Non GamStop Casinos UK: Best Offshore Sites Compared",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://topcasinosnogam.com/",
+          "ms": 1652,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -128380,7 +128382,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 69,
       "signals": [
@@ -128434,7 +128436,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -128449,21 +128451,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": 503,
-          "finalUrl": "https://www.croydonpeoplefirst.org.uk/",
-          "ms": 890,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "\"2430c-454-52b4355587b4a\"",
-          "lastModified": "Mon, 08 Feb 2016 14:51:18 GMT"
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -128658,6 +128645,19 @@
           "title": null,
           "etag": "\"2430c-454-52b4355587b4a\"",
           "lastModified": "Mon, 08 Feb 2016 14:51:18 GMT"
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 656,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -132373,10 +132373,10 @@
     "diverse-uk": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 4 of the last 7 checks"
+        "Website down on 3 of the last 7 checks"
       ],
       "since": "2026-11-07",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -132395,7 +132395,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 4 of the last 7 checks",
+          "detail": "Website down on 3 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -132445,19 +132445,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 303,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -132624,6 +132611,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.diverseuk.org/",
           "ms": 704,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Diverse",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.diverseuk.org/",
+          "ms": 744,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -132924,7 +132926,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-25",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -132993,22 +132995,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.dopaminedolls.co.uk/",
-          "ms": 144,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Dopamine Dolls | Join Our Community",
-          "etag": "W/\"b052990496ba43d287bdbae090852c15\"",
-          "lastModified": null,
-          "notModified": true
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -133197,6 +133183,22 @@
           "httpStatus": 304,
           "finalUrl": "https://www.dopaminedolls.co.uk/",
           "ms": 222,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Dopamine Dolls | Join Our Community",
+          "etag": "W/\"6401367e7028b1cc138bf1e9585304d6\"",
+          "lastModified": null,
+          "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.dopaminedolls.co.uk/",
+          "ms": 127,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -139537,7 +139539,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-06",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -139606,21 +139608,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.exetermencap.org.uk/",
-          "ms": 514,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Exeter &amp; District Mencap Society",
-          "etag": "W/\"f20aa3d9469f3505e20b882761ebbf627d736d4baaa5631bbfce3e4464211ebb\"",
-          "lastModified": "Fri, 16 Oct 2026 02:26:12 GMT"
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -139807,6 +139794,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.exetermencap.org.uk/",
           "ms": 562,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Exeter &amp; District Mencap Society",
+          "etag": "W/\"060e6090adb194fc58560d6e056405316892a6ab33a02a82623b519e859349c2\"",
+          "lastModified": "Sat, 28 Nov 2026 13:09:13 GMT"
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.exetermencap.org.uk/",
+          "ms": 427,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -144125,7 +144127,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -144194,21 +144196,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://geckocommunity.org.uk/",
-          "ms": 3998,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Gecko Community",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -144393,6 +144380,21 @@
           "httpStatus": 200,
           "finalUrl": "https://geckocommunity.org.uk/",
           "ms": 5190,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Gecko Community",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://geckocommunity.org.uk/",
+          "ms": 3182,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -144978,7 +144980,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -145047,21 +145049,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-16",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://grampianopportunities.org.uk/",
-          "ms": 1615,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home | Grampian Opportunities",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-17",
           "reachable": true,
@@ -145248,6 +145235,21 @@
           "httpStatus": 200,
           "finalUrl": "https://grampianopportunities.org.uk/",
           "ms": 1830,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home | Grampian Opportunities",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://grampianopportunities.org.uk/",
+          "ms": 1172,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -149051,7 +149053,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -152425,7 +152427,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -152494,22 +152496,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.horticarewakefield.org.uk/",
-          "ms": 604,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "\"132-652bca4b91687\"",
-          "lastModified": "Tue, 26 May 2026 18:27:11 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -152708,6 +152694,22 @@
           "movedTo": null,
           "title": null,
           "etag": "\"132-652bca4b91687\"",
+          "lastModified": "Tue, 26 May 2026 18:27:11 GMT",
+          "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.horticarewakefield.org.uk/",
+          "ms": 281,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": "W/\"132-652bca4b91687\"",
           "lastModified": "Tue, 26 May 2026 18:27:11 GMT",
           "notModified": true
         }
@@ -160184,7 +160186,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 78,
       "signals": [
@@ -160238,7 +160240,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -160253,21 +160255,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "http://www.kidz2gether.org.uk/",
-          "ms": 465,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Kidz2gether Bolton Children's Charity Autism Autistic ASD",
-          "etag": "\"16e1551-6c08-5a9fe735fd180-gzip\"",
-          "lastModified": "Thu, 09 Jul 2020 09:00:06 GMT"
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -160452,6 +160439,21 @@
           "httpStatus": 200,
           "finalUrl": "http://www.kidz2gether.org.uk/",
           "ms": 684,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Kidz2gether Bolton Children's Charity Autism Autistic ASD",
+          "etag": "\"16e1551-6c08-5a9fe735fd180-gzip\"",
+          "lastModified": "Thu, 09 Jul 2020 09:00:06 GMT"
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "http://www.kidz2gether.org.uk/",
+          "ms": 276,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -161337,7 +161339,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-23",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -161406,19 +161408,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 356,
-          "error": "TLS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -161581,6 +161570,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 569,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 266,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -166811,7 +166813,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -173688,10 +173690,10 @@
     "mencap-mon": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 6 of the last 7 checks"
+        "Website down on 5 of the last 7 checks"
       ],
       "since": "2026-10-22",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -173710,7 +173712,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 6 of the last 7 checks",
+          "detail": "Website down on 5 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -173760,21 +173762,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": 418,
-          "finalUrl": "https://www.mencapmon.com/",
-          "ms": 677,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "\"6af55ed9-34\"",
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -173968,6 +173955,21 @@
           "movedTo": null,
           "title": null,
           "etag": "\"6af55ed9-34\"",
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 202,
+          "finalUrl": "https://www.mencapmon.com/",
+          "ms": 291,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
           "lastModified": null
         }
       ]
@@ -181438,7 +181440,7 @@
         "Web address not found on 7 of the last 7 checks"
       ],
       "since": "2026-11-07",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -181507,19 +181509,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 96,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -181682,6 +181671,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 100,
+          "error": "DNS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 11,
           "error": "DNS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -182034,7 +182036,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -183985,7 +183987,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-27",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -184054,21 +184056,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": 500,
-          "finalUrl": "https://www.openstorytellers.org.uk/",
-          "ms": 4650,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -184265,6 +184252,21 @@
           "etag": "\"861-1796349805;br\"",
           "lastModified": null,
           "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://openstorytellers.org.uk/",
+          "ms": 4066,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - openstorytellers",
+          "etag": "\"998-1796662428;br\"",
+          "lastModified": null
         }
       ]
     },
@@ -184559,7 +184561,7 @@
         "Web address not found on 7 of the last 7 checks"
       ],
       "since": "2026-11-13",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -184628,19 +184630,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 82,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -184803,6 +184792,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 272,
+          "error": "DNS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 98,
           "error": "DNS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -185673,7 +185675,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -185742,21 +185744,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://oxfordmencap.org.uk/",
-          "ms": 1976,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Oxford and District Mencap &#8211; ‘Our vision is a world where people with a learning disability are valued equally, listened to and included.’",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -185941,6 +185928,21 @@
           "httpStatus": 200,
           "finalUrl": "https://oxfordmencap.org.uk/",
           "ms": 4790,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Oxford and District Mencap &#8211; ‘Our vision is a world where people with a learning disability are valued equally, listened to and included.’",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://oxfordmencap.org.uk/",
+          "ms": 4117,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -189721,7 +189723,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -194828,7 +194830,7 @@
         "Website now goes to pulpfrictioncio.org.uk"
       ],
       "since": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 94,
       "signals": [
@@ -194897,21 +194899,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.pulpfrictioncio.org.uk/",
-          "ms": 8536,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "pulpfrictioncio.org.uk",
-          "title": "Workplace Skills for Learning Disabled and Autistic People - Pulp Friction Charity CIO",
-          "etag": "\"1880-1795358417;br\"",
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -195106,6 +195093,21 @@
           "movedTo": "pulpfrictioncio.org.uk",
           "title": "Workplace Skills for Learning Disabled and Autistic People - Pulp Friction Charity CIO",
           "etag": "\"1995-1796568223;br\"",
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.pulpfrictioncio.org.uk/",
+          "ms": 3118,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "pulpfrictioncio.org.uk",
+          "title": "Workplace Skills for Learning Disabled and Autistic People - Pulp Friction Charity CIO",
+          "etag": "\"2210-1796649884;br\"",
           "lastModified": null
         }
       ]
@@ -200553,10 +200555,10 @@
     "rotherham-advocacy-partnerships": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1080025 is marked insolvent (register of 6 Dec 2026)"
+        "Proof: Charity 1080025 is marked insolvent (register of 7 Dec 2026)"
       ],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 40,
       "signals": [
@@ -200610,7 +200612,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1080025 is marked insolvent (register of 6 Dec 2026)",
+          "detail": "Charity 1080025 is marked insolvent (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -200625,21 +200627,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://rotherhamadvocacy.org.uk/",
-          "ms": 1050,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "SpinChester Casino UK: Features, Games, Bonuses & Mobile",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -200826,6 +200813,21 @@
           "httpStatus": 200,
           "finalUrl": "https://rotherhamadvocacy.org.uk/",
           "ms": 1135,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "SpinChester Casino UK: Features, Games, Bonuses & Mobile",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://rotherhamadvocacy.org.uk/",
+          "ms": 1136,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -204310,7 +204312,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -204379,19 +204381,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 363,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -204554,6 +204543,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 383,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 348,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -213426,10 +213428,10 @@
     "st-stephen-s-neighbourhood-centre-ltd": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 6 of the last 7 checks"
+        "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-22",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -213448,7 +213450,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 6 of the last 7 checks",
+          "detail": "Website down on 7 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -213498,19 +213500,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 20360,
-          "error": "Timeout",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -213685,6 +213674,19 @@
           "title": null,
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 20239,
+          "error": "Timeout",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -215990,7 +215992,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -216059,21 +216061,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://steppingstoneslearning.org.uk/",
-          "ms": 3995,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -216258,6 +216245,21 @@
           "httpStatus": 200,
           "finalUrl": "https://steppingstoneslearning.org.uk/",
           "ms": 5219,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://steppingstoneslearning.org.uk/",
+          "ms": 1861,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -227714,7 +227716,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -227783,22 +227785,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.elfrida.com/",
-          "ms": 973,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "The Elfrida Society - Home",
-          "etag": "\"e3e8-64ba3dfe93679\"",
-          "lastModified": "Wed, 25 Feb 2026 10:57:48 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -227993,6 +227979,22 @@
           "httpStatus": 304,
           "finalUrl": "https://www.elfrida.com/",
           "ms": 1446,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "The Elfrida Society - Home",
+          "etag": "\"e3e8-64ba3dfe93679\"",
+          "lastModified": "Wed, 25 Feb 2026 10:57:48 GMT",
+          "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.elfrida.com/",
+          "ms": 404,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -243784,7 +243786,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-25",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -243853,19 +243855,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 20060,
-          "error": "Timeout",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -244028,6 +244017,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 20051,
+          "error": "Timeout",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 20074,
           "error": "Timeout",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -249195,7 +249197,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -249264,21 +249266,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.wonderfullymadegroup.co.uk/",
-          "ms": 8381,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - Wonderfully Made",
-          "etag": "\"15-1793890069;br\"",
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -249476,6 +249463,22 @@
           "etag": "\"61-1796350718;br\"",
           "lastModified": null,
           "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.wonderfullymadegroup.co.uk/",
+          "ms": 5764,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Wonderfully Made",
+          "etag": "\"61-1796350718;br\"",
+          "lastModified": null,
+          "notModified": true
         }
       ]
     },
@@ -249483,7 +249486,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -249552,21 +249555,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.workingtogetherludlow.co.uk/",
-          "ms": 2511,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Working Together (Ludlow) – Established in 2002",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-08",
           "reachable": true,
@@ -249751,6 +249739,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.workingtogetherludlow.co.uk/",
           "ms": 2372,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Working Together (Ludlow) – Established in 2002",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.workingtogetherludlow.co.uk/",
+          "ms": 1318,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -250390,7 +250393,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -253764,7 +253767,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-18",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 92,
       "signals": [
@@ -253783,7 +253786,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "amber",
-          "detail": "Website down on 1 of the last 7 checks",
+          "detail": "Website down on 2 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -253833,21 +253836,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-10-30",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://harpendenmencap.com/",
-          "ms": 609,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Harpenden Mencap is a registered charity that provides care and support to adults with learning disabilities in Harpenden.",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-10-31",
           "reachable": true,
@@ -254034,6 +254022,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 521,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 505,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -258040,10 +258041,11 @@
     "stepping-stone-2to": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1168937 is dissolved (register of 6 Dec 2026)"
+        "Website now goes to google.com",
+        "Proof: Charity 1168937 is dissolved (register of 7 Dec 2026)"
       ],
       "since": "2026-11-13",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": true,
       "score": 0,
       "signals": [
@@ -258088,8 +258090,8 @@
           "label": "Same address",
           "weight": 5,
           "strength": "weak",
-          "level": "green",
-          "detail": "Website stays at its own address",
+          "level": "red",
+          "detail": "Website now goes to google.com",
           "kind": "evidence"
         },
         {
@@ -258098,7 +258100,7 @@
           "weight": 25,
           "level": "red",
           "provesClosure": true,
-          "detail": "Charity 1168937 is dissolved (register of 6 Dec 2026)",
+          "detail": "Charity 1168937 is dissolved (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -258113,22 +258115,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://steppingstone2to.blogspot.com/",
-          "ms": 213,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Stepping Stone2to",
-          "etag": "W/\"534ea6403e550c623700d3a76114acc2bc8baf241d531aa4ad0c08e2ab67583a\"",
-          "lastModified": "Sat, 31 Aug 2024 13:21:35 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-11-23",
           "reachable": true,
@@ -258326,6 +258312,21 @@
           "etag": "W/\"534ea6403e550c623700d3a76114acc2bc8baf241d531aa4ad0c08e2ab67583a\"",
           "lastModified": "Sat, 31 Aug 2024 13:21:35 GMT",
           "notModified": true
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 429,
+          "finalUrl": "https://www.google.com/sorry/index?continue=https://steppingstone2to.blogspot.com/&q=EgQ0Bwt8GJSY3NgGIi2jhYwi6r4TbFaA_j8Hjg52rYHQNLMgqJT5UNgWitllNw-RxcpifATuN4HWQicyAnJSWgFDYKi0mLnlts-TRA",
+          "ms": 895,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "google.com",
+          "title": null,
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -258681,7 +258682,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -259766,10 +259767,10 @@
     "staffordshire-adults-autistic-society": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 6 of the last 7 checks"
+        "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -259788,7 +259789,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 6 of the last 7 checks",
+          "detail": "Website down on 7 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -259838,21 +259839,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-22",
-          "reachable": false,
-          "httpStatus": 503,
-          "finalUrl": "https://staffs-autism.co.uk/",
-          "ms": 7161,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-23",
           "reachable": false,
@@ -260039,6 +260025,21 @@
           "httpStatus": 503,
           "finalUrl": "https://staffs-autism.co.uk/",
           "ms": 7232,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": 503,
+          "finalUrl": "https://staffs-autism.co.uk/",
+          "ms": 2456,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -261543,7 +261544,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 6 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 7 Dec 2026)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -261785,7 +261786,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-27",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 83,
       "signals": [
@@ -262026,6 +262027,19 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 141,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -262033,7 +262047,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -262281,6 +262295,21 @@
           "title": "Community Autism Project (CAP) | Market Weighton & East Yorkshire (1182903)",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.mwcap.co.uk/",
+          "ms": 231,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Community Autism Project (CAP) | Market Weighton & East Yorkshire (1182903)",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -262288,7 +262317,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-27",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -262491,6 +262520,21 @@
           "title": "Parking Landing",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.headwaynorthumberland.co.uk/",
+          "ms": 105,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Parking Landing",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -262498,7 +262542,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-27",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -262701,6 +262745,21 @@
           "title": "neurobetter — Neurodiversity and Mental Health Charity · neurobetter",
           "etag": "W/\"40593d586c673cc01cd0bbb7b9a149e7\"",
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://neurobetter.org/",
+          "ms": 617,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "neurobetter — Neurodiversity and Mental Health Charity · neurobetter",
+          "etag": "W/\"065a44524a258eff56b95c6d2b6e9e05\"",
+          "lastModified": null
         }
       ]
     },
@@ -262708,7 +262767,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-28",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -262896,16 +262955,31 @@
           "title": "Parking Landing",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.sparcsne.co.uk/",
+          "ms": 110,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Parking Landing",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
     "autism-support-allerdale-and-copeland": {
       "status": "Needs a check",
       "reasons": [
-        "Website now goes to rivageuk.co.uk"
+        "Website now goes to stellacaredevon.co.uk"
       ],
       "since": "2026-12-04",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 94,
       "signals": [
@@ -262951,7 +263025,7 @@
           "weight": 5,
           "strength": "weak",
           "level": "red",
-          "detail": "Website now goes to rivageuk.co.uk",
+          "detail": "Website now goes to stellacaredevon.co.uk",
           "kind": "evidence"
         },
         {
@@ -263033,6 +263107,21 @@
           "title": "Non GamStop Casinos - Top UK Sites Not on GamStop 2026",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://stellacaredevon.co.uk/",
+          "ms": 1184,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "stellacaredevon.co.uk",
+          "title": "Non GamStop Casinos (2026) Casino Sites Not on GamStop",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -263040,7 +263129,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "proven": false,
       "score": 100,
       "signals": [
@@ -263168,6 +263257,21 @@
           "title": "Olivia&#039;s World &#8211; Advocating for autism awareness and promoting diversity through education, collaboration, and authentic storytelling.",
           "etag": null,
           "lastModified": "Sat, 28 Nov 2026 22:49:12 GMT"
+        },
+        {
+          "date": "2026-12-07",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://itsoliviasworld.com/",
+          "ms": 57,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Olivia&#039;s World &#8211; Advocating for autism awareness and promoting diversity through education, collaboration, and authentic storytelling.",
+          "etag": null,
+          "lastModified": "Mon, 07 Dec 2026 12:44:36 GMT"
         }
       ]
     }
@@ -263210,7 +263314,7 @@
       "disallowAll": false
     },
     "nationalautistictaskforce.org.uk": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "disallowAll": false
     },
     "adhduk.co.uk": {
@@ -264994,7 +265098,7 @@
       "disallowAll": false
     },
     "www.diverseuk.org": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "disallowAll": false
     },
     "www.dopaminedolls.co.uk": {
@@ -266714,7 +266818,7 @@
       "disallowAll": false
     },
     "harpendenmencap.com": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "disallowAll": false
     },
     "raisingtwenty1.org.uk": {
@@ -266762,7 +266866,7 @@
       "disallowAll": false
     },
     "steppingstone2to.blogspot.com": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "disallowAll": false
     },
     "www.beamstaffs.org": {
