@@ -1,19 +1,20 @@
 ---
 title: Candidates
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 463 possible organisations on 7 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 462 possible organisations on 8 Dec 2026, from the charity registers of all 4 nations.
 > **Named for a condition:** 133. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 7 Dec 2026
+## 🆕 New on 8 Dec 2026
 
-- Nothing was added automatically.
+**Added to the directory automatically (1):** named for a condition, with a working website.
+- ✅ SPARKLERS FOUNDATION (England, Wales): autism
 
 - No new ones still settling.
 
@@ -26,7 +27,7 @@ updated: 2026-12-07
 | OCD | 1 | 1 | 0 | 0 |
 | Tourette syndrome | 0 | 0 | 0 | 2 |
 | Williams syndrome | 0 | 0 | 0 | 1 |
-| autism | 96 | 23 | 19 | 11 |
+| autism | 95 | 22 | 19 | 11 |
 | brain injury | 13 | 1 | 7 | 1 |
 | dyscalculia | 2 | 1 | 0 | 0 |
 | dyslexia | 22 | 5 | 2 | 0 |
@@ -34,7 +35,7 @@ updated: 2026-12-07
 | learning disability | 207 | 30 | 51 | 2 |
 | neurodiversity | 9 | 6 | 6 | 3 |
 | sensory processing | 1 | 0 | 0 | 0 |
-| **All** | **344** | **65** | **82** | **24** |
+| **All** | **343** | **64** | **82** | **24** |
 
 An organisation can count under more than one condition and more than one nation.
 
