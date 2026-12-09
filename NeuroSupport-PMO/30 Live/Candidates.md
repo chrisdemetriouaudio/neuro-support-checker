@@ -1,20 +1,20 @@
 ---
 title: Candidates
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 462 possible organisations on 8 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 462 possible organisations on 9 Dec 2026, from the charity registers of all 4 nations.
 > **Named for a condition:** 133. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 8 Dec 2026
+## 🆕 New on 9 Dec 2026
 
 **Added to the directory automatically (1):** named for a condition, with a working website.
-- ✅ SPARKLERS FOUNDATION (England, Wales): autism
+- ✅ DLD Professionals UK (England, Wales, Scotland, Northern Ireland): developmental language disorder
 
 - No new ones still settling.
 

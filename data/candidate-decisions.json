@@ -9478,5 +9478,11 @@
     "by": "automatic triage",
     "date": "2026-12-08",
     "reason": "the condition is what its description is about; offers support, advice, groups or activities; kept after reading the description (Claude (read the description), 18 Oct 2026)"
+  },
+  "ccew:1032678": {
+    "decision": "added",
+    "by": "automatic triage",
+    "date": "2026-12-09",
+    "reason": "named for developmental language disorder; offers support, advice, groups or activities"
   }
 }
