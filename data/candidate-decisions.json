@@ -9484,5 +9484,17 @@
     "by": "automatic triage",
     "date": "2026-12-09",
     "reason": "named for developmental language disorder; offers support, advice, groups or activities"
+  },
+  "oscr:SC043731": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-10",
+    "reason": "offers support, advice, groups or activities"
+  },
+  "oscr:SC052597": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-10",
+    "reason": "offers support, advice, groups or activities"
   }
 }

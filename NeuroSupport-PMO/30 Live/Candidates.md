@@ -1,22 +1,22 @@
 ---
 title: Candidates
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 462 possible organisations on 9 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 463 possible organisations on 10 Dec 2026, from the charity registers of all 4 nations.
 > **Named for a condition:** 133. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 9 Dec 2026
+## 🆕 New on 10 Dec 2026
 
-**Added to the directory automatically (1):** named for a condition, with a working website.
-- ✅ DLD Professionals UK (England, Wales, Scotland, Northern Ireland): developmental language disorder
+- Nothing was added automatically.
 
-- No new ones still settling.
+**New and still settling (1):** decided within 7 days. You can look at them in Admin → Review candidates, but you do not have to.
+- ⏳ JELLICOE ARTS (England): learning disability
 
 ## 🗺️ By nation and condition
 
@@ -32,10 +32,10 @@ updated: 2026-12-09
 | dyscalculia | 2 | 1 | 0 | 0 |
 | dyslexia | 22 | 5 | 2 | 0 |
 | dyspraxia (DCD) | 1 | 1 | 0 | 0 |
-| learning disability | 207 | 30 | 51 | 2 |
+| learning disability | 208 | 30 | 51 | 2 |
 | neurodiversity | 9 | 6 | 6 | 3 |
 | sensory processing | 1 | 0 | 0 | 0 |
-| **All** | **343** | **64** | **82** | **24** |
+| **All** | **344** | **64** | **82** | **24** |
 
 An organisation can count under more than one condition and more than one nation.
 
