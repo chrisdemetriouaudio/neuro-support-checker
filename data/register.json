@@ -1,5 +1,5 @@
 {
-  "extractDate": "2026-12-10",
+  "extractDate": "2026-12-11",
   "entries": {
     "205244": {
       "number": "205244",
@@ -7,7 +7,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-09-30",
+      "lastAccounts": "2026-09-30",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -484,14 +484,14 @@
     "295993": {
       "number": "295993",
       "name": "THE MALDON PIONEERS ASSOCIATION",
-      "status": "Registered",
-      "removedOn": null,
-      "reporting": "Submission Received",
+      "status": "Removed",
+      "removedOn": "2026-12-10",
+      "reporting": "Removed",
       "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
-      "web": "www.themaldonpioneers.com"
+      "web": null
     },
     "297201": {
       "number": "297201",
@@ -1602,8 +1602,8 @@
       "name": "HEADWAY ARTS",
       "status": "Registered",
       "removedOn": null,
-      "reporting": "Submission Received Late",
-      "lastAccounts": "2025-03-31",
+      "reporting": "Submission Received",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -1686,8 +1686,8 @@
       "name": "COLCHESTER PHOENIX AMATEUR SWIMMING CLUB",
       "status": "Registered",
       "removedOn": null,
-      "reporting": "Submission Overdue",
-      "lastAccounts": "2024-12-31",
+      "reporting": "Submission Received Late",
+      "lastAccounts": "2025-12-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -5823,7 +5823,7 @@
     },
     "1160477": {
       "number": "1160477",
-      "name": "ASPERGER LONDON AREA GROUP (ALAG)",
+      "name": "Autism London Area Group",
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
@@ -6346,7 +6346,7 @@
       "lastAccounts": "2025-12-31",
       "insolvent": false,
       "inAdministration": false,
-      "dissolved": true,
+      "dissolved": false,
       "web": "www.grooops.org"
     },
     "1168110": {
@@ -8071,7 +8071,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -10135,7 +10135,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
