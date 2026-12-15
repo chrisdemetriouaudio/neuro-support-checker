@@ -1,5 +1,5 @@
 {
-  "extractDate": "2026-12-13",
+  "extractDate": "2026-12-15",
   "entries": {
     "205244": {
       "number": "205244",
@@ -1219,7 +1219,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -3691,7 +3691,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -5989,6 +5989,18 @@
       "dissolved": false,
       "web": "www.hipincheshire.org.uk"
     },
+    "1162560": {
+      "number": "1162560",
+      "name": "BOLTON ADULT AUTISM SUPPORT",
+      "status": "Registered",
+      "removedOn": null,
+      "reporting": "Submission Received",
+      "lastAccounts": "2025-12-31",
+      "insolvent": false,
+      "inAdministration": false,
+      "dissolved": false,
+      "web": "www.boltonadultautismsupport.org.uk"
+    },
     "1162587": {
       "number": "1162587",
       "name": "AUTISM INCLUSIVE",
@@ -6019,7 +6031,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -7327,7 +7339,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -7471,7 +7483,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -7932,6 +7944,18 @@
       "inAdministration": false,
       "dissolved": false,
       "web": "www.waveforchange.org.uk"
+    },
+    "1190828": {
+      "number": "1190828",
+      "name": "GROW INSPIRES CHARITABLE TRUST",
+      "status": "Registered",
+      "removedOn": null,
+      "reporting": "Submission Received",
+      "lastAccounts": "2025-03-31",
+      "insolvent": false,
+      "inAdministration": false,
+      "dissolved": false,
+      "web": "https://growinspires.org"
     },
     "1190834": {
       "number": "1190834",
@@ -9469,6 +9493,18 @@
       "dissolved": false,
       "web": "https://www.audhduk.org"
     },
+    "1214956": {
+      "number": "1214956",
+      "name": "GRASS ROOT EDUCATION AND TRAINING PARTNERS",
+      "status": "Registered",
+      "removedOn": null,
+      "reporting": "New",
+      "lastAccounts": null,
+      "insolvent": false,
+      "inAdministration": false,
+      "dissolved": false,
+      "web": "www.gretpartnership.org"
+    },
     "1214978": {
       "number": "1214978",
       "name": "SPEAKING UP TOGETHER  BEYOND BOUNDARIES",
@@ -9919,7 +9955,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
