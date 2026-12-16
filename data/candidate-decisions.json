@@ -9526,5 +9526,11 @@
     "by": "automatic triage",
     "date": "2026-12-15",
     "reason": "the condition comes early in what it does; offers support, advice, groups or activities; the register says it gives advice, advocacy or information"
+  },
+  "ccew:276494": {
+    "decision": "added",
+    "by": "automatic triage",
+    "date": "2026-12-16",
+    "reason": "named for autism; the condition is what its description is about; offers support, advice, groups or activities"
   }
 }
