@@ -13,8 +13,7 @@ updated: 2026-12-16
 
 ## 🆕 New on 16 Dec 2026
 
-**Added to the directory automatically (1):** named for a condition, with a working website.
-- ✅ AUTISM FAMILY SUPPORT OXFORDSHIRE (England): autism
+- Nothing was added automatically.
 
 - No new ones still settling.
 
