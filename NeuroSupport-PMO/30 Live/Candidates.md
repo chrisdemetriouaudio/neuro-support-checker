@@ -1,17 +1,17 @@
 ---
 title: Candidates
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 460 possible organisations on 16 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 460 possible organisations on 17 Dec 2026, from the charity registers of all 4 nations.
 > **Named for a condition:** 132. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 16 Dec 2026
+## 🆕 New on 17 Dec 2026
 
 - Nothing was added automatically.
 
