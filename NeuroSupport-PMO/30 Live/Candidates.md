@@ -1,17 +1,17 @@
 ---
 title: Candidates
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 460 possible organisations on 19 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 459 possible organisations on 20 Dec 2026, from the charity registers of all 4 nations.
 > **Named for a condition:** 132. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 19 Dec 2026
+## 🆕 New on 20 Dec 2026
 
 - Nothing was added automatically.
 
@@ -26,7 +26,7 @@ updated: 2026-12-19
 | OCD | 1 | 1 | 0 | 0 |
 | Tourette syndrome | 0 | 0 | 0 | 2 |
 | Williams syndrome | 0 | 0 | 0 | 1 |
-| autism | 94 | 22 | 18 | 11 |
+| autism | 93 | 22 | 18 | 11 |
 | brain injury | 13 | 1 | 7 | 1 |
 | dyscalculia | 2 | 1 | 0 | 0 |
 | dyslexia | 22 | 5 | 2 | 0 |
@@ -34,7 +34,7 @@ updated: 2026-12-19
 | learning disability | 206 | 30 | 51 | 2 |
 | neurodiversity | 9 | 6 | 7 | 3 |
 | sensory processing | 1 | 0 | 0 | 0 |
-| **All** | **341** | **64** | **82** | **24** |
+| **All** | **340** | **64** | **82** | **24** |
 
 An organisation can count under more than one condition and more than one nation.
 
