@@ -9550,5 +9550,11 @@
     "by": "automatic triage",
     "date": "2026-12-22",
     "reason": "offers support, advice, groups or activities"
+  },
+  "oscr:SC026317": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-23",
+    "reason": "offers support, advice, groups or activities"
   }
 }
