@@ -9556,5 +9556,17 @@
     "by": "automatic triage",
     "date": "2026-12-23",
     "reason": "offers support, advice, groups or activities"
+  },
+  "oscr:SC046297": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-24",
+    "reason": "offers support, advice, groups or activities"
+  },
+  "oscr:SC044162": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-24",
+    "reason": "offers support, advice, groups or activities; gives grants rather than support"
   }
 }
