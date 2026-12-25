@@ -9568,5 +9568,11 @@
     "by": "automatic triage",
     "date": "2026-12-24",
     "reason": "offers support, advice, groups or activities; gives grants rather than support"
+  },
+  "ccew:1139757": {
+    "decision": "added",
+    "by": "automatic triage",
+    "date": "2026-12-25",
+    "reason": "the condition is what its description is about; offers support, advice, groups or activities; kept after reading the description (Claude (read the description), 18 Oct 2026)"
   }
 }
