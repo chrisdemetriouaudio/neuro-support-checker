@@ -1,5 +1,5 @@
 {
-  "extractDate": "2026-12-25",
+  "extractDate": "2026-12-26",
   "entries": {
     "205244": {
       "number": "205244",
@@ -7320,6 +7320,18 @@
       "inAdministration": false,
       "dissolved": false,
       "web": "www.thegardenhousemarple.com"
+    },
+    "1182222": {
+      "number": "1182222",
+      "name": "NEXT STEPS DEVELOPMENT",
+      "status": "Registered",
+      "removedOn": null,
+      "reporting": "Submission Double Default",
+      "lastAccounts": "2021-04-30",
+      "insolvent": true,
+      "inAdministration": false,
+      "dissolved": false,
+      "web": "www.nextstepsdev.co.uk"
     },
     "1182361": {
       "number": "1182361",
