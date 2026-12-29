@@ -1,14 +1,14 @@
 ---
 title: Live status
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 📡 Live status
 
 > [!info] At a glance
-> **Last check:** 28 Dec 2026, 932 services.
-> **To review:** 32 (12 likely closed, 20 need a check).
-> **Fine:** 896 look active, 0 confirmed. **Closed:** 4.
+> **Last check:** 29 Dec 2026, 932 services.
+> **To review:** 33 (12 likely closed, 21 need a check).
+> **Fine:** 895 look active, 0 confirmed. **Closed:** 4.
 > This page rewrites itself after every daily check. Edits made here are lost.
 
 > [!info]- How to read the ticks and the score (tap to open)
@@ -56,6 +56,7 @@ updated: 2026-12-28
 - 🟡 **Check St. Stephen's Neighbourhood Centre Ltd:** needs a check since 22 Nov 2026. Score 🟡 83.
 - 🟡 **Check Staffordshire Adults Autistic Society:** needs a check since 24 Nov 2026. Score 🟡 83.
 - 🟡 **Check UP Community:** needs a check since 25 Oct 2026. Score 🟡 83.
+- 🟡 **Check Neuroinclusive Education Network:** needs a check since 29 Dec 2026. Score 🟢 92.
 - 🟡 **Check Bolton Adult Autism Support:** needs a check since 21 Dec 2026. Score 🟢 94.
 - 🟡 **Check Exeter and District Mencap Society:** needs a check since 28 Dec 2026. Score 🟢 94.
 - 🟡 **Check One Life Autism Support Group:** needs a check since 17 Dec 2026. Score 🟢 94.
@@ -65,17 +66,17 @@ updated: 2026-12-28
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
 | [ADHD Liberty](https://www.adhdliberty.org) | ⚫ 0 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Removed from the charity register on 19 Nov 2026 |
 | [Grooops Dyslexia Aware Counselling](https://www.grooops.org) | ⚫ 0 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Removed from the charity register on 18 Dec 2026 |
-| [Stepping Stone 2to](https://steppingstone2to.blogspot.com) | ⚫ 0 | ✅ | ✅ | ✅ | ✅ | 🔴 | 🔴 | ⚪ | Website now goes to google.com. Proof: Charity 1168937 is dissolved (register of 28 Dec 2026) |
+| [Stepping Stone 2to](https://steppingstone2to.blogspot.com) | ⚫ 0 | ✅ | ✅ | ✅ | ✅ | 🔴 | 🔴 | ⚪ | Website now goes to google.com. Proof: Charity 1168937 is dissolved (register of 29 Dec 2026) |
 | [The Centre for Brain Injury Rehabilitation and Development](https://www.birdcharity.org.uk) | ⚫ 0 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Removed from the charity register on 11 Nov 2026 |
 | [The Maldon Pioneers Association](https://www.themaldonpioneers.com) | ⚫ 0 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Removed from the charity register on 10 Dec 2026 |
-| [Bemix](https://www.bemix.org) | 🔴 40 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Charity 1205783 is in administration (register of 28 Dec 2026) |
-| [Next Steps Development](https://www.nextstepsdev.co.uk) | 🔴 40 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Charity 1182222 is marked insolvent (register of 28 Dec 2026) |
-| [Rotherham Advocacy Partnerships](https://www.rotherhamadvocacy.org.uk) | 🔴 40 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Charity 1080025 is marked insolvent (register of 28 Dec 2026) |
-| [Headway Norfolk and Waveney Ltd](https://www.headway-nw.org.uk) | 🟠 61 | 🟡 | 🔴 | ✅ | ✅ | ✅ | 🟡 | ⚪ | Website down on 5 of the last 7 checks |
+| [Bemix](https://www.bemix.org) | 🔴 40 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Charity 1205783 is in administration (register of 29 Dec 2026) |
+| [Next Steps Development](https://www.nextstepsdev.co.uk) | 🔴 40 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Charity 1182222 is marked insolvent (register of 29 Dec 2026) |
+| [Rotherham Advocacy Partnerships](https://www.rotherhamadvocacy.org.uk) | 🔴 40 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | Proof: Charity 1080025 is marked insolvent (register of 29 Dec 2026) |
+| [Headway Norfolk and Waveney Ltd](https://www.headway-nw.org.uk) | 🟠 61 | 🟡 | 🔴 | ✅ | ✅ | ✅ | 🟡 | ⚪ | Website down on 6 of the last 7 checks |
 | [Autism Rocks](https://www.autism.rocks) | 🟠 69 | ✅ | 🔴 | ✅ | ✅ | ✅ | 🟡 | ⚪ | Website down on 6 of the last 7 checks |
 | [Croydon People First](https://www.croydonpeoplefirst.org.uk) | 🟠 69 | ✅ | 🔴 | ✅ | ✅ | ✅ | 🟡 | ⚪ | Website down on 7 of the last 7 checks |
 | [Cricket Federation for People with Disabilities](https://www.cfpd.org.uk) | 🟡 81 | ✅ | ✅ | ✅ | ✅ | 🔴 | 🟡 | ⚪ | Website now goes to topcasinosnogam.com |
-| [Autism Support Allerdale and Copeland](https://www.asaac.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 5 of the last 7 checks |
+| [Autism Support Allerdale and Copeland](https://www.asaac.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 6 of the last 7 checks |
 | [Bolton Smiley Faces](https://boltonsmileyfaces.org.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 7 of the last 7 checks |
 | [Community Autism Project (Cap)](https://www.mwcap.co.uk) | 🟡 83 | 🔴 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | Web address not found on 7 of the last 7 checks |
 | [Community Connex Ltd.](https://www.communityconnex.co.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 6 of the last 7 checks |
@@ -91,6 +92,7 @@ updated: 2026-12-28
 | [St. Stephen's Neighbourhood Centre Ltd](https://www.ssnc.org.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 7 of the last 7 checks |
 | [Staffordshire Adults Autistic Society](https://staffs-autism.co.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 7 of the last 7 checks |
 | [UP Community](http://upcommunity.org.uk) | 🟡 83 | ✅ | 🔴 | ✅ | ✅ | ✅ | ✅ | ⚪ | Website down on 7 of the last 7 checks |
+| [Neuroinclusive Education Network](https://www.nen.org.uk) | 🟢 92 | ✅ | ✅ | ✅ | ✅ | 🔴 | ⚪ | ⚪ | Website now goes to autism.org.uk |
 | [Bolton Adult Autism Support](https://www.boltonadultautismsupport.org.uk) | 🟢 94 | ✅ | ✅ | ✅ | ✅ | 🔴 | ✅ | ⚪ | Website now goes to b-aas.org.uk |
 | [Exeter and District Mencap Society](http://www.exetermencap.org.uk) | 🟢 94 | ✅ | ✅ | ✅ | ✅ | 🔴 | ✅ | ⚪ | Website now goes to google.com |
 | [One Life Autism Support Group](https://www.onelifewales.com) | 🟢 94 | ✅ | ✅ | ✅ | ✅ | 🔴 | ✅ | ⚪ | Website now goes to dakotatrc.com |
@@ -100,38 +102,38 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 
 ## ✅ Fine
 
-> [!success]- 896 services look fine (lowest score first)
+> [!success]- 895 services look fine (lowest score first)
 > | Service | Score | Web address | Website answers | No closing notice | Not for sale | Same address | Charity register | Confirmed by them | Last checked |
 > | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |
-> | [Autism Independent UK](https://www.autismuk.com) | 🟡 78 | ✅ | 🟡 | ✅ | ✅ | ✅ | 🟡 | ⚪ | 28 Dec 2026 |
+> | [Autism Independent UK](https://www.autismuk.com) | 🟡 78 | ✅ | 🟡 | ✅ | ✅ | ✅ | 🟡 | ⚪ | 29 Dec 2026 |
 > | [Autism Aware UK](https://www.autismaware.co.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Autism Inclusive](https://www.aicrewe.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Bee Unique](https://www.beeuniquecharity.co.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Bridging the Gap South East](https://www.btgse.co.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
-> | [Clair's Parents Meeting Parents ADHD Support](https://www.clairspmpadhd.org) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 28 Dec 2026 |
+> | [Clair's Parents Meeting Parents ADHD Support](https://www.clairspmpadhd.org) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 29 Dec 2026 |
 > | [Els for Autism (UK)](https://www.elsforautism.org) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Families of Autistic Children Together](https://www.factautism.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Head Injury Support Limited](https://www.headinjurysupport.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 28 Dec 2026 |
 > | [Helensburgh & Lomond Autism](https://www.helensburghandlomondautism.co.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Inspired by Autism](https://inspiredbyautism.org) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
-> | [Kidz2gether](http://www.kidz2gether.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 26 Dec 2026 |
+> | [Kidz2gether](http://www.kidz2gether.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 29 Dec 2026 |
 > | [Little Treasures](https://www.littletreasures.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [North Warwickshire & Coventry Dyslexia Association](https://www.justdyslexic.org.uk) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Oj's Sensory Interaction Trust](https://www.ojscare.org) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Pennine Mencap](https://www.penninemencap.org) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
 > | [Run For Autism HAND](https://www.runforautismhand.com) | 🟡 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ⚪ | 27 Dec 2026 |
-> | [Blooming Gardeners SCIO](https://bloominggardeners.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Cerebra](https://cerebra.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Cerebral Palsy United Football Club](https://www.cpunited.co.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Croydon Contacts](http://www.croydoncontacts.com) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Cure Clcn4 Ltd](https://cureclcn4.org) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Down's Syndrome - Derby](https://www.dsderby.org) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [East Lancashire Down's Syndrome Support Group](http://www.eastlancsds.com) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Head Injured People in Cheshire](https://www.hipincheshire.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Neurodiversity Action](https://www.neurodiversityaction.org) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [One to One](https://www.onetoone.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Speakeasy Now](https://www.speakeasynow.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Windsor & Maidenhead Starfish Swimming Club](http://starfish-swimming.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [Blooming Gardeners SCIO](https://bloominggardeners.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Cerebra](https://cerebra.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Cerebral Palsy United Football Club](https://www.cpunited.co.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Croydon Contacts](http://www.croydoncontacts.com) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Cure Clcn4 Ltd](https://cureclcn4.org) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Down's Syndrome - Derby](https://www.dsderby.org) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [East Lancashire Down's Syndrome Support Group](http://www.eastlancsds.com) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Head Injured People in Cheshire](https://www.hipincheshire.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [One to One](https://www.onetoone.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Speakeasy Now](https://www.speakeasynow.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Values Into Action Scotland](https://www.viascotland.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Windsor & Maidenhead Starfish Swimming Club](http://starfish-swimming.org.uk) | 🟢 92 | ✅ | 🟡 | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [188 Charity](https://www.188daycentre.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [21 Plus](https://21plus.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [21 Together](https://www.21together.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -142,7 +144,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [ABC Autism Group](https://www.facebook.com/abc.autism.s) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [About with Friends](https://www.aboutwithfriends.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Access All Areas](http://www.accessallareasproductions.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Access Theatre CIO](https://www.accesstheatre.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Access Theatre CIO](https://www.accesstheatre.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Accessible Learning Foundation Ltd](https://www.accessiblelearningfoundation.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Achieveability Limited](https://www.achieveability.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Action for Autism Barnsley](https://www.afabarnsley.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -170,7 +172,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Aim Higher](https://aimhighercharity.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Airedale and Wharfedale Autism Resource](https://www.aware-uk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Al Imran Centre for Autism and Cancer](https://www.alimrancharity.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Alex Foundation](https://www.alexfoundation.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Alex Foundation](https://www.alexfoundation.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [All In!](https://allindorset.co.uk/allin) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [All Spectrum](https://www.allspectrum.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Always Bee You CIO](https://www.alwaysbeeyou.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
@@ -190,7 +192,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Asd Helping Hands](https://www.asdhelpinghands.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Asd Rainbows](https://asdrainbows.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Asist](https://www.asist.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Asperger East Anglia](https://www.asperger.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Asperger East Anglia](https://www.asperger.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Asperger London Area Group (Alag)](https://www.alag.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Asperger's Syndrome Foundation](https://www.aspergerfoundation.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Aspie Limited](https://www.aspie.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -210,15 +212,15 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Autism Central](https://www.autismcentral.nhs.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | ⚪ | 27 Dec 2026 |
 > | [Autism Early Support Trust Limited](https://www.autismearlysupport.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autism East Midlands](https://www.autismeastmidlands.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Autism Family Support Oxfordshire](https://www.afso.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [Autism Family Support Oxfordshire](https://www.afso.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Autism Football Association](https://www.autismfa.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Autism Forward CIO](https://www.autismforward.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Autism Forward CIO](https://www.autismforward.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Autism Hampshire](https://www.autismhampshire.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Autism Initiatives](https://www.autisminitiatives.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [Autism Initiatives](https://www.autisminitiatives.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Autism Networks (A.n)](https://www.autismnetworks.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autism NI](https://www.autismni.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autism Parents Together (Tees Valley)](https://www.autismparentstogether.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Autism Plus](https://www.autismplus.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [Autism Plus](https://www.autismplus.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Autism Rocks (Fife) SCIO](https://www.autismrocksfife.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autism Support Crawley](https://www.autismsupportcrawley.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autism Sussex Housing Limited](https://www.aspens.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -233,7 +235,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Autistic Parents UK](https://www.autisticparentsuk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autistic Social Hub - Aberdeen](https://www.ash-a.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autistic Society Greater Manchester Area](https://i-am-autism.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Autistic UK](https://autisticuk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | ⚪ | 26 Dec 2026 |
+> | [Autistic UK](https://autisticuk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | ⚪ | 29 Dec 2026 |
 > | [Autistic Voices Advocating Together for Autonomous Rights](https://avatar-borders.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Autistica](https://www.autistica.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Avalon (Autism Parental Support & Respite Services)](https://www.avalon.scot) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -287,7 +289,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Caretrade Charitable Trust](https://www.care-trade.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Carlisle Mencap](https://www.carlislemencap.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Carmarthen Breakthro' (Breakthro' Caerfyrddin) Project](https://www.carmarthen-breakthro.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Carmarthenshire People First](https://www.carmarthenshirepeoplefirst.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Carmarthenshire People First](https://www.carmarthenshirepeoplefirst.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Carousel Project](https://www.carousel.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Carrickfergus & District Mencap Society](https://www.carrickfergusmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Casba](https://www.casba.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -319,11 +321,11 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Cornwall Downs Syndrome Support Group](https://www.cdssg.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Cornwall People First](https://www.cornwallpeoplefirst.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Cotswold Downs Syndrome Group](https://cotswolddownssyndrome.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Council for the Registration of Schools Teaching Dyslexic Pupils](https://www.crested.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Council for the Registration of Schools Teaching Dyslexic Pupils](https://www.crested.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [CREATE Aberdeen](https://www.createaberdeen.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [Creating Adventures](https://www.creatingadventures.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Creating Chaos](https://www.wearecreatingchaos.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Creative Mentors Foundation](https://www.creativementors.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Creative Mentors Foundation](https://www.creativementors.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Croydon Mencap](https://www.croydonmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [CTI 2000](https://www.cti2000.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Cumbria Cerebral Palsy](https://www.cumbriacerebralpalsy.net) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -342,7 +344,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [DFN Project SEARCH](https://www.dfnprojectsearch.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Disability Initiative](https://www.disabilityinitiative.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Diverse UK](https://www.diverseuk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [DLD Professionals UK](https://www.naplic.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [DLD Professionals UK](https://www.naplic.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Dogs for Autism](https://www.dogsforautism.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Doncaster Centre for Basic Skills and Dyslexia Limited](https://www.doncastercentre.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Doncaster Mencap](https://www.localmencapdoncaster.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -414,7 +416,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Garvald Edinburgh](https://www.garvaldedinburgh.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Gateshead Kestrels (Disability Sports Club)](http://www.cedarsacademy.org.uk/website/gateshead_kestrels_disability_sports_club/9980) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Gateway Into the Community](https://www.gatewayintothecommunity.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Gecko Community](https://www.geckocommunity.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Gecko Community](https://www.geckocommunity.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Genius Within](https://www.geniuswithin.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | ⚪ | 27 Dec 2026 |
 > | [Get Changed Theatre Company](https://www.getchanged.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Gifts for Dyslexia](https://www.giftsfordyslexia.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -465,7 +467,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Headway Luton Ltd](https://www.headwayluton.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Headway North Derbyshire](https://www.headwaynorthderbyshire.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Headway North Staffordshire (Head Injuries Association) Ltd](https://www.headwaynorthstaffs.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Headway North West London](https://www.headwaynorthwestlondon.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Headway North West London](https://www.headwaynorthwestlondon.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Headway Northumberland](https://www.headwaynorthumberland.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Headway Nottingham Limited](https://www.headwaynottingham.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Headway Plymouth](https://www.headwayplymouth.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -504,7 +506,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Hope Gb](https://www.hopegb.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Horsley, Bookham and Leatherhead RDA](https://www.hblrda.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Horticap](https://www.horticap.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Horticare](https://www.horticarewakefield.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Horticare](https://www.horticarewakefield.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Hubbub Theatre Company](https://www.hubbubtheatre.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Huddersfield Downs Syndrome Support Group](https://www.hdssg.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [Hull Red CIO](https://www.hullred.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -521,7 +523,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Intoart Projects](https://www.intoart.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [IPSEA](https://www.ipsea.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Irene Vera Foundation](https://ireneverafoundation.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Itsoliviasworlduk](https://www.itsoliviasworld.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Itsoliviasworlduk](https://www.itsoliviasworld.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Iwork4me](https://www.iwork4me.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Jackie's Drop in Centre](https://www.jackiesdropin.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Jennyruth Workshops Ltd](https://www.jennyruth.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -608,7 +610,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Merton Mencap](https://www.mertonmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Mid Surrey Mencap](https://www.midsurreymencap.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Mid Warwickshire Society for Mentally Handicapped Children and Adults](https://www.wayaheaduk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Mid-Norfolk Mencap](https://www.midnorfolkmencap.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [Mid-Norfolk Mencap](https://www.midnorfolkmencap.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Millennium Farm Trust](https://www.depden.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Miracles to Believe in (a Charity for Children with Autism)](https://www.mtbi.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Missenden Walled Garden CIO](https://www.missendenwalledgarden.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -634,10 +636,10 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Neurodivergent Safe Space](https://www.neurodivergentsafespace.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Neurodivergents Take a Stand](https://nds-take-a-stand.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Neurodiversatsea](https://neurodiversatsea.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
+> | [Neurodiversity Action](https://www.neurodiversityaction.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Neurodiversity in Business](https://neurodiversity.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Neurodiversity in Law](https://www.neurodiversityinlaw.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Neuroharmony](https://www.neuroharmony.life) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Neuroinclusive Education Network](https://www.nen.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | ⚪ | 28 Dec 2026 |
 > | [Neuroverse Artist Collective](https://neuroverseartistcollective.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [New Forest Mencap](https://www.newforestmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [New Opportunities for Community and Support (Nocs)](https://nocscharity.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
@@ -670,7 +672,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Outside in Pathways Ltd](https://outsideinpathways.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Outside the Box CIO](https://outsidetheboxcio.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Owl Blue](https://www.owlblue.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Oxford and District Mencap](https://www.oxfordmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Oxford and District Mencap](https://www.oxfordmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Oxford Head Injury Services](https://www.oxfordheadinjuryservices.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [Oxfordshire Autistic Society for Information and Support](https://oasisonline.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Oxfordshire Family Support Network](https://www.oxfsn.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -774,7 +776,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Signposts (Mid-Sussex) Ltd](https://www.signpostsmidsussex.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Sky Autism Support](https://skyautismsupport.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [SNAP Special Needs Action Project](https://www.snapinverness.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Snowflake School for Children with Autism Limited](https://www.snowflakeschool.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Snowflake School for Children with Autism Limited](https://www.snowflakeschool.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Social Eyes](https://socialeyesrotherham.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Social Life Opportunities (Solo)](https://www.sociallifeopportunities.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Social Link](https://www.sociallinkcharity.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -814,7 +816,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Step](https://www.stepfootball.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Step and Stone Works CIO](https://www.stepandstone.co) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [Step (Swindon)](https://stepswindon.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Stepping Stones Learning and Leisure](https://www.steppingstoneslearning.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Stepping Stones Learning and Leisure](https://www.steppingstoneslearning.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Steps Conductive Education Centre](https://www.stepscentre.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Stockport, East Cheshire, High Peak, Urmston & District Cerebral Palsy Society](https://www.supportability.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Stockport Support Group for Parents and Carers of Children and Young People with ADHD](https://www.spacestockport.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -834,7 +836,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Support for Children Living with Disabilities and Autism](https://www.scldacharity.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Support Training Activities and Respite Services](https://www.wiganstars.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Supported Activities Programme](https://www.supportedactivities.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Supporting Autism in Lanarkshire](http://www.sailautism.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Supporting Autism in Lanarkshire](http://www.sailautism.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Supporting People Achieving Real Choice](https://www.sparccharity.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Surrey Blues Disability Football Club](http://www.surreyblues.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Sutton Dyslexia Association](https://www.suttondyslexia.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -848,7 +850,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Team Domenica](https://www.teamdomenica.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Tees Valley Buddies](https://teesvalleybuddies.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Action Group](https://www.actiongroup.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [The ADD-Vance ADHD and Autism Trust](https://www.add-vance.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [The ADD-Vance ADHD and Autism Trust](https://www.add-vance.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [The Advisory Group](https://www.theadvisorygroup.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Aiteal Trust](https://www.theaitealtrust.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Aldingbourne Trust](https://www.aldingbournetrust.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -878,7 +880,7 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [The Dyslexia Foundation](https://www.dyslexia-help.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Dyslexia Research Trust](https://www.dyslexic.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Eden Dora Trust for Children with Encephalitis Ltd](https://www.edendoratrust.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [The Elfrida Society](https://www.elfrida.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [The Elfrida Society](https://www.elfrida.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [The Emily Jordan Foundation Projects Limited](https://www.theemilyjordanfoundation.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [The Engine Shed](http://www.theengineshed.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Epping Forest Sunflower Group](https://sunflowergroup.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -889,11 +891,11 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [The Gloucestershire Dyslexia Association](https://glosdyslexia.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Group the Musical](http://www.thegroupthemusical.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Hampshire Dyslexia Association](http://www.hantsda.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [The Harington Scheme Limited](https://www.harington.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [The Harington Scheme Limited](https://www.harington.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [The Henry Grierson ADHD & Mental Health Foundation](https://www.henrygrierson.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Hereford and Worcester Dyslexia Association](https://www.hwda.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Hidden](https://thehidden.charity) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [The Hive (Halifax) Ltd](https://www.thehivehalifax.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [The Hive (Halifax) Ltd](https://www.thehivehalifax.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [The Honiton 729 Club](https://www.honiton729club.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Hub Yeovil Community Support Charity](https://www.thehubyeovil.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [The Huddersfield Support Group for Autism](https://www.hsga.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -956,13 +958,13 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Tracks Autism](http://www.tracks-autism.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Tribe Autism Support Ards & North Down](https://www.tribeautismsupport.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Triple a Performer](https://www.tripleaperformer.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
-> | [Triple a Project (All About Autism)](https://www.tripleaproject.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Triple a Project (All About Autism)](https://www.tripleaproject.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Triumph Over Phobia (Top UK)](https://www.topuk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Two Rhythms](https://www.tworhythms.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Unbroken Kids Moray](https://unbroken-kids.mymawebsite.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Under the Stars](https://www.underthestars.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [United Kingdom Acquired Brain Injury Forum](https://www.ukabif.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [United Kingdom Sports Association for People with Learning Disability](https://www.sportexceluk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [United Kingdom Sports Association for People with Learning Disability](https://www.sportexceluk.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [United Response](https://www.unitedresponse.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Uniting Friends Ltd](https://www.unitingfriends.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Up & Downs](http://upanddownswm.weebly.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -970,7 +972,6 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Ups and Downs](https://www.upsndowns.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Upward Mobility Ltd](https://www.upmo.org) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Us in a Bus](https://www.usinabus.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Values Into Action Scotland](https://www.viascotland.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
 > | [Vision Beyond Autism UK](https://www.visionbeyondautism.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
 > | [Vocal Advocacy](https://www.vocaladvocacy.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Voices of Aphasia](https://www.voicesofaphasia.com) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
@@ -993,12 +994,12 @@ To decide: use the **admin page** (https://neurosupport.labs.chrisdemetriou.com/
 > | [Wimborne Wagtails Swimming Club for the Disabled](https://www.wimbornewagtails.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Winchester Go LD](https://www.winchestergold.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Wirral Mencap](https://wirralmencap.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Wonderfully Made CIO](https://wonderfullymadegroup.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
-> | [Working Together (Ludlow) Ltd](https://workingtogetherludlow.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 26 Dec 2026 |
+> | [Wonderfully Made CIO](https://wonderfullymadegroup.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
+> | [Working Together (Ludlow) Ltd](https://workingtogetherludlow.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 > | [Yellow Submarine Holidays](http://www.yellowsubmarine.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Yorkshire Rose Dyslexia](https://www.yorkshirerosedyslexia.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
 > | [Your Voice Advocacy Project](https://www.yourvoiceadvocacy.org.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 27 Dec 2026 |
-> | [Zigzag Leeds Autism Support](https://www.zigzagautismservices.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 28 Dec 2026 |
+> | [Zigzag Leeds Autism Support](https://www.zigzagautismservices.co.uk) | 🟢 100 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚪ | 29 Dec 2026 |
 
 > [!note]- 4 closed (archived, not deleted)
 > - **ADHD Foundation:** Closed by Chris on 18 Oct 2026: No longer active.
