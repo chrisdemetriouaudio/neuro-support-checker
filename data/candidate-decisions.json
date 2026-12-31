@@ -9586,5 +9586,11 @@
     "by": "automatic triage",
     "date": "2026-12-29",
     "reason": "offers support, advice, groups or activities; gives grants rather than support"
+  },
+  "oscr:SC053835": {
+    "decision": "rejected",
+    "by": "automatic triage",
+    "date": "2026-12-31",
+    "reason": "offers support, advice, groups or activities"
   }
 }

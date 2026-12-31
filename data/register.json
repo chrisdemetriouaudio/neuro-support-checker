@@ -1,5 +1,5 @@
 {
-  "extractDate": "2026-12-30",
+  "extractDate": "2026-12-31",
   "entries": {
     "205244": {
       "number": "205244",
@@ -487,7 +487,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-09-30",
+      "lastAccounts": "2026-09-30",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -5575,7 +5575,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
@@ -10231,7 +10231,7 @@
       "status": "Registered",
       "removedOn": null,
       "reporting": "Submission Received",
-      "lastAccounts": "2025-03-31",
+      "lastAccounts": "2026-03-31",
       "insolvent": false,
       "inAdministration": false,
       "dissolved": false,
