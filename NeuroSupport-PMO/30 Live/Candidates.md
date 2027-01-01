@@ -1,17 +1,18 @@
 ---
 title: Candidates
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 🔎 Candidates
 
 > [!info] At a glance
-> **Found:** 458 possible organisations on 31 Dec 2026, from the charity registers of all 4 nations.
+> **Found:** 458 possible organisations on 1 Jan 2027, from the charity registers of all 4 nations.
 > **Named for a condition:** 132. The rest mention one in their description.
 > **Decided automatically every morning:** clear ones added (website checked), misfits turned away, anything unclear after 7 days parked. Nobody has to review them.
+> 🔴 **Could not read:** Scotland. Those nations may be missing.
 > This page rewrites itself each time discovery runs (every morning).
 
-## 🆕 New on 31 Dec 2026
+## 🆕 New on 1 Jan 2027
 
 - Nothing was added automatically.
 
@@ -40,5 +41,5 @@ An organisation can count under more than one condition and more than one nation
 
 > [!note]- Sources (tap to open)
 > - England and Wales: Charity Commission register of charities.
-> - Scotland: © Crown Copyright and database right 2026. Contains information from the Scottish Charity Register supplied by the Office of the Scottish Charity Regulator and licensed under the Open Government Licence v.3.0.
+> - Scotland: © Crown Copyright and database right 2027. Contains information from the Scottish Charity Register supplied by the Office of the Scottish Charity Regulator and licensed under the Open Government Licence v.3.0.
 > - Northern Ireland: Charity Commission for Northern Ireland register of charities (Open Government Licence).

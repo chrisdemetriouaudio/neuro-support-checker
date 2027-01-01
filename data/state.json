@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:37:59.286Z",
+  "updated": "2027-01-01T15:01:01.330Z",
   "orgs": {
     "ambitious-about-autism": {
       "status": "Looks active",
@@ -953,7 +953,7 @@
         "Website now goes to autism.org.uk"
       ],
       "since": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -1022,21 +1022,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-29",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.nen.org.uk/",
-          "ms": 872,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Neuroinclusive Education Network",
-          "etag": "W/\"1795966159\"",
-          "lastModified": "Sun, 29 Nov 2026 15:29:19 GMT"
-        },
         {
           "date": "2026-12-02",
           "reachable": true,
@@ -1231,6 +1216,21 @@
           "title": "Neuroinclusive Education Network",
           "etag": null,
           "lastModified": "Thu, 31 Dec 2026 14:38:01 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.autism.org.uk/learn/neuroinclusive-education-network",
+          "ms": 1443,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "autism.org.uk",
+          "title": "Neuroinclusive Education Network",
+          "etag": null,
+          "lastModified": "Fri, 01 Jan 2027 15:00:36 GMT"
         }
       ]
     },
@@ -1521,7 +1521,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -1590,22 +1590,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-04",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.autisticuk.org/",
-          "ms": 511,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home | Autistic UK CIC",
-          "etag": "W/\"cfb535749678cdf719e8e1eccd9d57ae\"",
-          "lastModified": null,
-          "notModified": true
-        },
         {
           "date": "2026-12-07",
           "reachable": true,
@@ -1801,6 +1785,21 @@
           "movedTo": null,
           "title": "Home | Autistic UK CIC",
           "etag": "W/\"f3670164028fabc5b62b712f72340255\"",
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.autisticuk.org/",
+          "ms": 986,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home | Autistic UK CIC",
+          "etag": "W/\"e3cd495649ab4fb5f38764aef45893b9\"",
           "lastModified": null
         }
       ]
@@ -3008,7 +3007,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1120898 is in administration (register of 31 Dec 2026)",
+          "detail": "Charity 1120898 is in administration (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -4819,7 +4818,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1058352 is marked insolvent (register of 31 Dec 2026)",
+          "detail": "Charity 1058352 is marked insolvent (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -5158,7 +5157,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -5209,8 +5208,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC000951, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC000951 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -7434,7 +7433,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -7485,8 +7484,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC009068, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC009068 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -8717,7 +8716,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "green",
-          "detail": "Registered charity 288141, last accounts to 31 Mar 2025",
+          "detail": "Registered charity 288141, last accounts to 31 Mar 2026",
           "kind": "proof",
           "strength": "strong"
         },
@@ -8948,7 +8947,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -9017,21 +9016,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://autisminitiatives.org/",
-          "ms": 2291,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Autism Charity for Children and Adults | Autism Initiatives",
-          "etag": "\"1060-1797596256;br\"",
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -9223,6 +9207,21 @@
           "movedTo": null,
           "title": "Autism Charity for Children and Adults | Autism Initiatives",
           "etag": "\"7754-1798725380;br\"",
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://autisminitiatives.org/",
+          "ms": 2262,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Autism Charity for Children and Adults | Autism Initiatives",
+          "etag": "\"9086-1798815553;br\"",
           "lastModified": null
         }
       ]
@@ -10656,7 +10655,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -10725,21 +10724,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://autismplus.co.uk/",
-          "ms": 1316,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Autism Plus - Adding Value to Lives",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -10922,6 +10906,21 @@
           "httpStatus": 200,
           "finalUrl": "https://autismplus.co.uk/",
           "ms": 2034,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Autism Plus - Adding Value to Lives",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://autismplus.co.uk/",
+          "ms": 1677,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -13790,7 +13789,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -13841,8 +13840,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC053898, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC053898 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -14656,7 +14655,7 @@
         "Proof: Removed from the charity register on 19 Nov 2026"
       ],
       "since": "2026-11-20",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": true,
       "score": 0,
       "signals": [
@@ -14726,21 +14725,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.adhdliberty.org/",
-          "ms": 506,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "ADHD LIBERTY - ADHD Liberty Worldwide",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -14935,6 +14919,21 @@
           "title": "ADHD LIBERTY - ADHD Liberty Worldwide",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.adhdliberty.org/",
+          "ms": 1168,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "ADHD LIBERTY - ADHD Liberty Worldwide",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -14944,7 +14943,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -14995,8 +14994,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054154, last accounts to 30 Apr 2026",
+          "level": "amber",
+          "detail": "Charity number SC054154 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -15516,7 +15515,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -15567,8 +15566,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC055363, last accounts to never",
+          "level": "amber",
+          "detail": "Charity number SC055363 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -16376,7 +16375,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -16445,21 +16444,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-03",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.asperger.org.uk/",
-          "ms": 3512,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Asperger East Anglia &#8211; working toward and supporting independence",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-06",
           "reachable": true,
@@ -16646,6 +16630,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.asperger.org.uk/",
           "ms": 3381,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Asperger East Anglia &#8211; working toward and supporting independence",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.asperger.org.uk/",
+          "ms": 2375,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -17815,7 +17814,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -17866,8 +17865,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC007421, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC007421 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -18724,7 +18723,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -18955,7 +18954,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-11",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -18974,7 +18973,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "amber",
-          "detail": "Website down on 1 of the last 7 checks",
+          "detail": "Website down on 2 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -19024,21 +19023,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-24",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.autismbedfordshire.net/",
-          "ms": 14789,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Autism Bedfordshire",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-27",
           "reachable": true,
@@ -19231,6 +19215,19 @@
           "title": "Autism Bedfordshire",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 20418,
+          "error": "Timeout",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -19810,7 +19807,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -19861,8 +19858,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC047640, last accounts to 31 May 2026",
+          "level": "amber",
+          "detail": "Charity number SC047640 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -20098,7 +20095,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -20167,21 +20164,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.autismforward.org.uk/",
-          "ms": 2399,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - Autism Forward",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -20374,6 +20356,21 @@
           "title": "Home - Autism Forward",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.autismforward.org.uk/",
+          "ms": 3013,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Autism Forward",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -20435,7 +20432,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -20666,9 +20663,9 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-15",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 78,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -20684,8 +20681,8 @@
           "label": "Website answers",
           "weight": 15,
           "strength": "weak",
-          "level": "amber",
-          "detail": "Website down on 1 of the last 7 checks",
+          "level": "green",
+          "detail": "Website answered at every check",
           "kind": "evidence"
         },
         {
@@ -20720,7 +20717,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -20735,21 +20732,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-12",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://autismuk.com/",
-          "ms": 4000,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - Autism independent UK",
-          "etag": null,
-          "lastModified": "Sat, 12 Dec 2026 06:02:50 GMT"
-        },
         {
           "date": "2026-12-15",
           "reachable": true,
@@ -20940,6 +20922,21 @@
           "title": "Home - Autism independent UK",
           "etag": null,
           "lastModified": "Thu, 31 Dec 2026 06:01:14 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://autismuk.com/",
+          "ms": 8661,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Autism independent UK",
+          "etag": null,
+          "lastModified": "Fri, 01 Jan 2027 06:03:37 GMT"
         }
       ]
     },
@@ -21521,10 +21518,10 @@
     "autism-rocks": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 6 of the last 7 checks"
+        "Website down on 5 of the last 7 checks"
       ],
       "since": "2026-10-20",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 69,
       "signals": [
@@ -21543,7 +21540,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 6 of the last 7 checks",
+          "detail": "Website down on 5 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -21578,7 +21575,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -21593,19 +21590,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 143,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -21776,6 +21760,21 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.autism.rocks/",
+          "ms": 696,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -21785,7 +21784,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -21836,8 +21835,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC045130, last accounts to 30 Apr 2025",
+          "level": "amber",
+          "detail": "Charity number SC045130 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -23265,7 +23264,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Charity number SC052254 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -24355,7 +24354,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -24406,8 +24405,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054031, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC054031 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -24938,7 +24937,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -24989,8 +24988,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC053393, last accounts to 28 May 2026",
+          "level": "amber",
+          "detail": "Charity number SC053393 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -25223,7 +25222,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -25274,8 +25273,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC048395, last accounts to 31 Mar 2025",
+          "level": "amber",
+          "detail": "Charity number SC048395 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -27523,7 +27522,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -27574,8 +27573,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC041778, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC041778 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -27812,7 +27811,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -27863,8 +27862,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC032273, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC032273 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -31532,7 +31531,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -31601,21 +31600,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.crested.org.uk/",
-          "ms": 661,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "CReSTeD",
-          "etag": "\"15e22e5-3a4c-6560a1c1d6d10-gzip\"",
-          "lastModified": "Tue, 07 Jul 2026 19:08:01 GMT"
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -31800,6 +31784,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.crested.org.uk/",
           "ms": 1035,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "CReSTeD",
+          "etag": "\"15e22e5-3a4c-6560a1c1d6d10-gzip\"",
+          "lastModified": "Tue, 07 Jul 2026 19:08:01 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.crested.org.uk/",
+          "ms": 560,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -32100,7 +32099,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -32151,8 +32150,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC052778, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC052778 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -33821,7 +33820,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -33890,21 +33889,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.dsderby.org/",
-          "ms": 4529,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Down’s Syndrome – Derby | Supporting families in Derby",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -34087,6 +34071,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.dsderby.org/",
           "ms": 4768,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Down’s Syndrome – Derby | Supporting families in Derby",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.dsderby.org/",
+          "ms": 5229,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -35530,7 +35529,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -35581,8 +35580,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC011012, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC011012 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -38959,7 +38958,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -39010,8 +39009,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC016814, last accounts to 31 Dec 2025",
+          "level": "amber",
+          "detail": "Charity number SC016814 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -40389,7 +40388,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -40440,8 +40439,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC006528, last accounts to 31 Mar 2025",
+          "level": "amber",
+          "detail": "Charity number SC006528 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -41301,7 +41300,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -41871,7 +41870,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -43242,7 +43241,7 @@
         "Proof: Removed from the charity register on 18 Dec 2026"
       ],
       "since": "2026-12-19",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": true,
       "score": 0,
       "signals": [
@@ -43312,21 +43311,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.grooops.org/",
-          "ms": 312,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Dyslexia Aware Counselling in North London | Coaching, Training and Support | GroOops",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -43521,6 +43505,21 @@
           "title": "Dyslexia Aware Counselling in North London | Coaching, Training and Support | GroOops",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.grooops.org/",
+          "ms": 358,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Dyslexia Aware Counselling in North London | Coaching, Training and Support | GroOops",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -43530,7 +43529,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -43581,8 +43580,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC039992, last accounts to 31 Dec 2025",
+          "level": "amber",
+          "detail": "Charity number SC039992 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -44100,7 +44099,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -44151,8 +44150,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC013340, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC013340 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -44955,7 +44954,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-12-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -45024,19 +45023,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 590,
-          "error": "TLS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -45199,6 +45185,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 810,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 628,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -48348,7 +48347,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -48399,8 +48398,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC035535, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC035535 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -49484,7 +49483,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -49535,8 +49534,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC023551, last accounts to 31 Dec 2025",
+          "level": "amber",
+          "detail": "Charity number SC023551 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -50634,7 +50633,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-12-28",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 69,
       "signals": [
@@ -50688,7 +50687,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -50703,19 +50702,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 51,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -50878,6 +50864,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 2145,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 1222,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -51461,7 +51460,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -51530,21 +51529,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.headwaynorthwestlondon.org.uk/",
-          "ms": 727,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Headway North West London (HNWL)",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -51729,6 +51713,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.headwaynorthwestlondon.org.uk/",
           "ms": 1446,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Headway North West London (HNWL)",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.headwaynorthwestlondon.org.uk/",
+          "ms": 899,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -57510,7 +57509,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Charity number SC045096 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -58887,7 +58886,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -58938,8 +58937,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC033312, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC033312 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -60082,7 +60081,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Charity number SC047355 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -68039,7 +68038,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-09",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -68108,21 +68107,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-11",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://neurodiversityaction.org/",
-          "ms": 7953,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Neurodiversity Action",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-12",
           "reachable": true,
@@ -68307,6 +68291,21 @@
           "httpStatus": 200,
           "finalUrl": "https://neurodiversityaction.org/",
           "ms": 15111,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Neurodiversity Action",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://neurodiversityaction.org/",
+          "ms": 19761,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -70907,7 +70906,7 @@
         "Website now goes to freeproversion.com"
       ],
       "since": "2026-12-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 86,
       "signals": [
@@ -70976,22 +70975,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://dakotatrc.com/installment-loans-in-north-dakota/",
-          "ms": 759,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "dakotatrc.com",
-          "title": "CIPIT88 – Eksplorasi Permainan Online & Teknologi di Situs Terpercaya Server Thailand",
-          "etag": null,
-          "lastModified": "Wed, 16 Dec 2026 14:31:33 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -71197,6 +71180,21 @@
           "title": null,
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://freeproversion.com/kategori-software/video-audio/",
+          "ms": 720,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "freeproversion.com",
+          "title": "CIPIT88 – Eksplorasi Permainan Online & Teknologi di Situs Terpercaya Server Thailand",
+          "etag": null,
+          "lastModified": "Tue, 29 Dec 2026 19:55:34 GMT"
         }
       ]
     },
@@ -72937,7 +72935,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -72988,8 +72986,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC048183, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC048183 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -73792,7 +73790,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -73843,8 +73841,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC043269, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC043269 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -75838,7 +75836,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -76374,7 +76372,7 @@
       "since": "2026-10-26",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -76425,8 +76423,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC032846, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC032846 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -78662,7 +78660,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -78731,21 +78729,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://snowflakeschool.org.uk/",
-          "ms": 2302,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Snowflake School &#8211; Improving the quality of family life",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -78930,6 +78913,21 @@
           "httpStatus": 200,
           "finalUrl": "https://snowflakeschool.org.uk/",
           "ms": 11558,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Snowflake School &#8211; Improving the quality of family life",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://snowflakeschool.org.uk/",
+          "ms": 2656,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -80671,7 +80669,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -80740,19 +80738,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 399,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -80915,6 +80900,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 10303,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 426,
           "error": "Network",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -81503,7 +81501,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -81554,8 +81552,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC020848, last accounts to 31 Mar 2025",
+          "level": "amber",
+          "detail": "Charity number SC020848 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -82078,7 +82076,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -82129,8 +82127,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC052228, last accounts to 31 Jan 2026",
+          "level": "amber",
+          "detail": "Charity number SC052228 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -82932,9 +82930,9 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -82985,8 +82983,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC046814, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC046814 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -83001,21 +82999,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "http://sailautism.org.uk/",
-          "ms": 2450,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Sail Autism &#8211; Supporting Autism In Lanarkshire",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -83200,6 +83183,21 @@
           "httpStatus": 200,
           "finalUrl": "http://sailautism.org.uk/",
           "ms": 3920,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Sail Autism &#8211; Supporting Autism In Lanarkshire",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "http://sailautism.org.uk/",
+          "ms": 2637,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -83502,7 +83500,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -83553,8 +83551,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC046946, last accounts to 30 Nov 2025",
+          "level": "amber",
+          "detail": "Charity number SC046946 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -84068,7 +84066,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -84137,21 +84135,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.add-vance.org/",
-          "ms": 4754,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home | ADD-vance - The ADHD &amp; Autism Trust, Hertfordshire",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -84336,6 +84319,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.add-vance.org/",
           "ms": 1920,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home | ADD-vance - The ADHD &amp; Autism Trust, Hertfordshire",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.add-vance.org/",
+          "ms": 1720,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -86358,7 +86356,7 @@
         "Proof: Removed from the charity register on 11 Nov 2026"
       ],
       "since": "2026-11-12",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": true,
       "score": 0,
       "signals": [
@@ -86428,22 +86426,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://birdcharity.org.uk/",
-          "ms": 3847,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Top Online Casinos - Roulette Sites for UK Players",
-          "etag": "\"6b227f6f-f7ce\"",
-          "lastModified": "Wed, 16 Dec 2026 12:09:19 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -86631,6 +86613,21 @@
           "httpStatus": 403,
           "finalUrl": "https://www.birdcharity.org.uk/",
           "ms": 120,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 403,
+          "finalUrl": "https://www.birdcharity.org.uk/",
+          "ms": 79,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -87504,7 +87501,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -87555,8 +87552,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC047332, last accounts to 28 Feb 2026",
+          "level": "amber",
+          "detail": "Charity number SC047332 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -90654,7 +90651,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -90705,8 +90702,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC047320, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC047320 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -92368,7 +92365,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -92419,8 +92416,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC021851, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC021851 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -93508,7 +93505,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -93577,21 +93574,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://tripleaproject.org.uk/",
-          "ms": 1965,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Triple A Project - All About Autism",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -93776,6 +93758,21 @@
           "httpStatus": 200,
           "finalUrl": "https://tripleaproject.org.uk/",
           "ms": 2544,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Triple A Project - All About Autism",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://tripleaproject.org.uk/",
+          "ms": 1969,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -94076,7 +94073,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -94145,21 +94142,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://sportexceluk.org/",
-          "ms": 823,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Sport Excel UK &#8211; Sport learning disability intellectual disability autism Down syndrome",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -94344,6 +94326,21 @@
           "httpStatus": 200,
           "finalUrl": "https://sportexceluk.org/",
           "ms": 3151,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Sport Excel UK &#8211; Sport learning disability intellectual disability autism Down syndrome",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://sportexceluk.org/",
+          "ms": 3405,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -96078,7 +96075,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -96129,8 +96126,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC049897, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC049897 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -96646,7 +96643,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-24",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -96715,21 +96712,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://zigzagautismservices.com/",
-          "ms": 3079,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "zigzagautismservices.com",
-          "title": "ZigZag Autism Services &#8211; Coming Soon",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -96912,6 +96894,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.zigzagautismservices.co.uk/",
           "ms": 1755,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "ZigZag Autism Support Services Leeds",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.zigzagautismservices.co.uk/",
+          "ms": 2322,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -99507,7 +99504,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -99576,21 +99573,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://accesstheatre.org/",
-          "ms": 1165,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Access Theatre",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -99775,6 +99757,21 @@
           "httpStatus": 200,
           "finalUrl": "https://accesstheatre.org/",
           "ms": 1964,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Access Theatre",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://accesstheatre.org/",
+          "ms": 2707,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -102079,7 +102076,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -102130,8 +102127,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC026064, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC026064 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -102930,7 +102927,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -102999,21 +102996,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.alexfoundation.org.uk/",
-          "ms": 1906,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Alex foundation",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -103198,6 +103180,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.alexfoundation.org.uk/",
           "ms": 4623,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Alex foundation",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.alexfoundation.org.uk/",
+          "ms": 6275,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -103498,7 +103495,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-12",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -103567,21 +103564,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-16",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://alwaysbeeyou.uk/",
-          "ms": 16209,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Always Bee You &#8211; Supporting adults with learning disabilities to achieve their potential",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-17",
           "reachable": true,
@@ -103772,6 +103754,21 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://alwaysbeeyou.uk/",
+          "ms": 8151,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Always Bee You &#8211; Supporting adults with learning disabilities to achieve their potential",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -108646,7 +108643,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -108697,8 +108694,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054332, last accounts to 1 Apr 2026",
+          "level": "amber",
+          "detail": "Charity number SC054332 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -108929,7 +108926,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -108980,8 +108977,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC035595, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC035595 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -110990,7 +110987,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -111220,10 +111217,10 @@
     "bemix": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1205783 is in administration (register of 31 Dec 2026)"
+        "Proof: Charity 1205783 is in administration (register of 1 Jan 2027)"
       ],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 40,
       "signals": [
@@ -111277,7 +111274,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1205783 is in administration (register of 31 Dec 2026)",
+          "detail": "Charity 1205783 is in administration (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -111292,21 +111289,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.bemix.org/",
-          "ms": 236,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "bemix",
-          "etag": null,
-          "lastModified": "Fri, 18 Dec 2026 12:49:03 GMT"
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -111493,6 +111475,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.bemix.org/",
           "ms": 357,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "bemix",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.bemix.org/",
+          "ms": 1922,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -112651,9 +112648,9 @@
         "Website down on 3 of the last 7 checks"
       ],
       "since": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 83,
+      "score": 69,
       "signals": [
         {
           "key": "address",
@@ -112704,8 +112701,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC053019, last accounts to 31 Dec 2025",
+          "level": "amber",
+          "detail": "Charity number SC053019 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -112720,21 +112717,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://bloominggardeners.org.uk/",
-          "ms": 633,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Blooming Gardeners | Providing Horticultural Training for Adults with Learning Disabilities",
-          "etag": null,
-          "lastModified": "Sat, 05 Dec 2026 07:43:00 GMT"
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -112921,6 +112903,21 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://bloominggardeners.org.uk/",
+          "ms": 10225,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Blooming Gardeners | Providing Horticultural Training for Adults with Learning Disabilities",
+          "etag": null,
+          "lastModified": "Fri, 01 Jan 2027 08:35:17 GMT"
         }
       ]
     },
@@ -119501,7 +119498,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -119570,21 +119567,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.carmarthenshirepeoplefirst.co.uk/",
-          "ms": 1384,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Carmarthenshire People First | Advocacy, Support and Training for adults with learning disabilities in Carmarthenshire.",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -119774,6 +119756,22 @@
           "httpStatus": 304,
           "finalUrl": "https://carmarthenshirepeoplefirst.co.uk/",
           "ms": 1640,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Carmarthenshire People First",
+          "etag": "\"105c03-662938329acc8\"",
+          "lastModified": "Mon, 14 Dec 2026 08:06:00 GMT",
+          "notModified": true
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://carmarthenshirepeoplefirst.co.uk/",
+          "ms": 620,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -121520,7 +121518,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -121571,8 +121569,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC025729, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC025729 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -121817,7 +121815,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -121886,21 +121884,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-29",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.cpunited.co.uk/",
-          "ms": 1503,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "One moment, please...",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-02",
           "reachable": true,
@@ -122087,6 +122070,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.cpunited.co.uk/",
           "ms": 1998,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Cerebral Palsy United FC",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.cpunited.co.uk/",
+          "ms": 1164,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -124693,7 +124691,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -124744,8 +124742,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC024228, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC024228 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -124979,7 +124977,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -125048,21 +125046,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": 418,
-          "finalUrl": "https://www.communityconnex.co.uk/",
-          "ms": 288,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "\"6b1acc43-34\"",
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -125249,6 +125232,21 @@
           "httpStatus": 418,
           "finalUrl": "https://www.communityconnex.co.uk/",
           "ms": 552,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": "\"6b22be10-34\"",
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": 418,
+          "finalUrl": "https://www.communityconnex.co.uk/",
+          "ms": 477,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -126126,7 +126124,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -126177,8 +126175,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC041611, last accounts to 30 Jun 2025",
+          "level": "amber",
+          "detail": "Charity number SC041611 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -126991,7 +126989,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -127060,21 +127058,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://creativementors.org/",
-          "ms": 1244,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Creative Mentors Foundation",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -127267,6 +127250,21 @@
           "title": "Creative Mentors Foundation",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://creativementors.org/",
+          "ms": 1398,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Creative Mentors Foundation",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -127276,7 +127274,7 @@
         "Website now goes to topcasinosnogam.com"
       ],
       "since": "2026-11-20",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 81,
       "signals": [
@@ -127330,7 +127328,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -127345,21 +127343,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://topcasinosnogam.com/",
-          "ms": 2274,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "topcasinosnogam.com",
-          "title": "Non GamStop Casinos UK: Best Offshore Sites Compared",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -127546,6 +127529,21 @@
           "httpStatus": 200,
           "finalUrl": "https://topcasinosnogam.com/",
           "ms": 1689,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "topcasinosnogam.com",
+          "title": "Non GamStop Casinos UK: Best Offshore Sites Compared",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://topcasinosnogam.com/",
+          "ms": 2264,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -128131,7 +128129,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-24",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 69,
       "signals": [
@@ -128185,7 +128183,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -128200,19 +128198,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 550,
-          "error": "TLS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -128375,6 +128360,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 681,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 824,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -128958,9 +128956,9 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-15",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 92,
+      "score": 100,
       "signals": [
         {
           "key": "address",
@@ -128976,8 +128974,8 @@
           "label": "Website answers",
           "weight": 15,
           "strength": "weak",
-          "level": "amber",
-          "detail": "Website down on 1 of the last 7 checks",
+          "level": "green",
+          "detail": "Website answered at every check",
           "kind": "evidence"
         },
         {
@@ -129027,21 +129025,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-12",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://cureclcn4.org/",
-          "ms": 8107,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - Cure CLCN4",
-          "etag": "\"9f638b82336e6d5548d149779c3e5e1f\"",
-          "lastModified": "Sat, 12 Dec 2026 22:17:46 GMT"
-        },
         {
           "date": "2026-12-15",
           "reachable": true,
@@ -129234,6 +129217,21 @@
           "title": "Home - Cure CLCN4",
           "etag": "\"2d1ff6e57439d5ee5dcddae30b6e949d\"",
           "lastModified": "Thu, 31 Dec 2026 14:30:26 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://cureclcn4.org/",
+          "ms": 3956,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Cure CLCN4",
+          "etag": "\"ea1e950b026ab8be18bb32422e795401\"",
+          "lastModified": "Fri, 01 Jan 2027 15:01:16 GMT"
         }
       ]
     },
@@ -129530,7 +129528,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-12-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -129599,21 +129597,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-11",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://daisieskidsclub.org/",
-          "ms": 1873,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Dasies Kidsclub &#8211; My WordPress Blog",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-15",
           "reachable": true,
@@ -129780,6 +129763,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 402,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 458,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -130650,7 +130646,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -130701,8 +130697,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC052107, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC052107 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -131506,7 +131502,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -131557,8 +131553,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC049891, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC049891 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -132646,7 +132642,7 @@
       "since": "2026-11-25",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -132697,8 +132693,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC052659, last accounts to 30 Jun 2025",
+          "level": "amber",
+          "detail": "Charity number SC052659 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -134939,7 +134935,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -134990,8 +134986,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC022333, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC022333 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -137517,7 +137513,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -137568,8 +137564,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC016961, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC016961 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -137802,7 +137798,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -137853,8 +137849,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC021077, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC021077 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -139231,12 +139227,14 @@
       ]
     },
     "exeter-and-district-mencap-society": {
-      "status": "Looks active",
-      "reasons": [],
-      "since": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "status": "Needs a check",
+      "reasons": [
+        "Website now goes to google.com"
+      ],
+      "since": "2027-01-01",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 100,
+      "score": 94,
       "signals": [
         {
           "key": "address",
@@ -139279,8 +139277,8 @@
           "label": "Same address",
           "weight": 5,
           "strength": "weak",
-          "level": "green",
-          "detail": "Website stays at its own address",
+          "level": "red",
+          "detail": "Website now goes to google.com",
           "kind": "evidence"
         },
         {
@@ -139303,21 +139301,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.exetermencap.org.uk/",
-          "ms": 419,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Exeter &amp; District Mencap Society",
-          "etag": "W/\"060e6090adb194fc58560d6e056405316892a6ab33a02a82623b519e859349c2\"",
-          "lastModified": "Sat, 28 Nov 2026 13:09:13 GMT"
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -139514,6 +139497,21 @@
           "title": "Exeter &amp; District Mencap Society",
           "etag": "W/\"060e6090adb194fc58560d6e056405316892a6ab33a02a82623b519e859349c2\"",
           "lastModified": "Sat, 28 Nov 2026 13:09:13 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 429,
+          "finalUrl": "http://www.google.com/sorry/index?continue=http://www.exetermencap.org.uk/&q=EgSslUH6GLn_3tkGIi0FdZyDCor8fh_gF9B9iMzhERit20B80E3PNg22Tcd0e31hvZAu4VCgqQ0GhhIyAnJSWgFDYLPC2aiKraLDZA",
+          "ms": 721,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "google.com",
+          "title": null,
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -139523,7 +139521,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -139574,8 +139572,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC002280, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC002280 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -141527,7 +141525,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -141578,8 +141576,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054302, last accounts to 30 Jun 2026",
+          "level": "amber",
+          "detail": "Charity number SC054302 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -142960,7 +142958,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -143011,8 +143009,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC014228, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC014228 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -143820,7 +143818,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -143889,21 +143887,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://geckocommunity.org.uk/",
-          "ms": 3182,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Gecko Community",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -144088,6 +144071,21 @@
           "httpStatus": 200,
           "finalUrl": "https://geckocommunity.org.uk/",
           "ms": 4802,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Gecko Community",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://geckocommunity.org.uk/",
+          "ms": 2868,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -144676,7 +144674,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -144727,8 +144725,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC030396, last accounts to 30 Jun 2025",
+          "level": "amber",
+          "detail": "Charity number SC030396 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -145249,7 +145247,7 @@
       "since": "2026-11-13",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -145300,8 +145298,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC039334, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC039334 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -146958,7 +146956,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -147009,8 +147007,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC055340, last accounts to never",
+          "level": "amber",
+          "detail": "Charity number SC055340 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -148411,7 +148409,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -148480,21 +148478,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-29",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.hipincheshire.org.uk/",
-          "ms": 929,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "One moment, please...",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-02",
           "reachable": true,
@@ -148689,6 +148672,21 @@
           "title": "HIPinCheshire - Head Injured people In Cheshire2",
           "etag": "\"d199472c6d2cd4b04efa632c31aa6efb\"",
           "lastModified": "Thu, 31 Dec 2026 14:32:58 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.hipincheshire.org.uk/",
+          "ms": 1216,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "HIPinCheshire - Head Injured people In Cheshire2",
+          "etag": "\"28c8af61b3cf930080e0b7c2f46d2929\"",
+          "lastModified": "Fri, 01 Jan 2027 14:50:59 GMT"
         }
       ]
     },
@@ -148750,7 +148748,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -149266,7 +149264,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -149317,8 +149315,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC048278, last accounts to 31 Aug 2026",
+          "level": "amber",
+          "detail": "Charity number SC048278 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -152118,7 +152116,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -152187,22 +152185,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.horticarewakefield.org.uk/",
-          "ms": 281,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "W/\"132-652bca4b91687\"",
-          "lastModified": "Tue, 26 May 2026 18:27:11 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -152391,6 +152373,22 @@
           "httpStatus": 304,
           "finalUrl": "https://www.horticarewakefield.org.uk/",
           "ms": 948,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": "\"132-652bca4b91687\"",
+          "lastModified": "Tue, 26 May 2026 18:27:11 GMT",
+          "notModified": true
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.horticarewakefield.org.uk/",
+          "ms": 429,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -154710,7 +154708,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -154761,8 +154759,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC030132, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC030132 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -155859,7 +155857,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -155910,8 +155908,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC041508, last accounts to 30 Sep 2025",
+          "level": "amber",
+          "detail": "Charity number SC041508 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -159876,7 +159874,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 86,
       "signals": [
@@ -159930,7 +159928,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -159945,21 +159943,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "http://www.kidz2gether.org.uk/",
-          "ms": 276,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Kidz2gether Bolton Children's Charity Autism Autistic ASD",
-          "etag": "\"16e1551-6c08-5a9fe735fd180-gzip\"",
-          "lastModified": "Thu, 09 Jul 2020 09:00:06 GMT"
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -160144,6 +160127,21 @@
           "httpStatus": 200,
           "finalUrl": "http://www.kidz2gether.org.uk/",
           "ms": 585,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Kidz2gether Bolton Children's Charity Autism Autistic ASD",
+          "etag": "\"16e1551-6c08-5a9fe735fd180-gzip\"",
+          "lastModified": "Thu, 09 Jul 2020 09:00:06 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "http://www.kidz2gether.org.uk/",
+          "ms": 415,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -161023,7 +161021,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -161092,19 +161090,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 641,
-          "error": "TLS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -161267,6 +161252,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 543,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 330,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -165574,7 +165572,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -165625,8 +165623,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC055724, last accounts to never",
+          "level": "amber",
+          "detail": "Charity number SC055724 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -166484,7 +166482,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -168457,7 +168455,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -168508,8 +168506,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC053236, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC053236 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -169044,7 +169042,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -169095,8 +169093,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC017635, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC017635 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -173339,7 +173337,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -173408,21 +173406,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": 418,
-          "finalUrl": "https://www.mencapmon.com/",
-          "ms": 297,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": "\"6b1acc43-34\"",
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -173609,6 +173592,21 @@
           "httpStatus": 418,
           "finalUrl": "https://www.mencapmon.com/",
           "ms": 472,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": "\"6b22be10-34\"",
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": 418,
+          "finalUrl": "https://www.mencapmon.com/",
+          "ms": 378,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -174484,7 +174482,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -174553,21 +174551,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.midnorfolkmencap.org/",
-          "ms": 1180,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Mid Norfolk Mencap | Supporting individuals with a learning disability and their families",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -174750,6 +174733,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.midnorfolkmencap.org/",
           "ms": 1339,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Mid Norfolk Mencap | Supporting individuals with a learning disability and their families",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.midnorfolkmencap.org/",
+          "ms": 1077,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -176775,7 +176773,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -176826,8 +176824,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC028479, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC028479 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -181065,7 +181063,7 @@
         "Web address not found on 7 of the last 7 checks"
       ],
       "since": "2026-11-07",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -181134,19 +181132,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 82,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -181309,6 +181294,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 117,
+          "error": "DNS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 37,
           "error": "DNS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -181661,7 +181659,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -182177,7 +182175,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -182228,8 +182226,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC048628, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC048628 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -182472,7 +182470,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -182523,8 +182521,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054662, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC054662 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -182755,7 +182753,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-28",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -182824,21 +182822,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-11",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.onetoone.org.uk/",
-          "ms": 1067,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "One To One - The Befriender Scheme - Supporting adults with learning disabilities in their personal choices of activities",
-          "etag": null,
-          "lastModified": "Fri, 11 Dec 2026 23:39:08 GMT"
-        },
         {
           "date": "2026-12-15",
           "reachable": true,
@@ -183031,6 +183014,21 @@
           "title": "One To One - The Befriender Scheme - Supporting adults with learning disabilities in their personal choices of activities",
           "etag": null,
           "lastModified": "Thu, 31 Dec 2026 14:38:31 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.onetoone.org.uk/",
+          "ms": 1119,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "One To One - The Befriender Scheme - Supporting adults with learning disabilities in their personal choices of activities",
+          "etag": null,
+          "lastModified": "Fri, 01 Jan 2027 15:01:16 GMT"
         }
       ]
     },
@@ -184182,7 +184180,7 @@
         "Web address not found on 7 of the last 7 checks"
       ],
       "since": "2026-11-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -184251,19 +184249,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 97,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -184426,6 +184411,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 193,
+          "error": "DNS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 185,
           "error": "DNS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -185298,7 +185296,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -185367,21 +185365,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://oxfordmencap.org.uk/",
-          "ms": 4117,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Oxford and District Mencap &#8211; ‘Our vision is a world where people with a learning disability are valued equally, listened to and included.’",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -185566,6 +185549,21 @@
           "httpStatus": 200,
           "finalUrl": "https://oxfordmencap.org.uk/",
           "ms": 2946,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Oxford and District Mencap &#8211; ‘Our vision is a world where people with a learning disability are valued equally, listened to and included.’",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://oxfordmencap.org.uk/",
+          "ms": 1952,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -187002,7 +187000,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -187053,8 +187051,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC027857, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC027857 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -187287,7 +187285,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -187338,8 +187336,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC042678, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC042678 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -189339,7 +189337,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Overdue\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Overdue\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -189863,7 +189861,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -189914,8 +189912,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC026039, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC026039 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -194439,7 +194437,7 @@
         "Website now goes to pulpfrictioncio.org.uk"
       ],
       "since": "2026-12-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 94,
       "signals": [
@@ -194508,21 +194506,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.pulpfrictioncio.org.uk/",
-          "ms": 2665,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "pulpfrictioncio.org.uk",
-          "title": "Workplace Skills for Learning Disabled and Autistic People - Pulp Friction Charity CIO",
-          "etag": "\"3757-1797597279;br\"",
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -194716,6 +194699,21 @@
           "movedTo": "pulpfrictioncio.org.uk",
           "title": "Workplace Skills for Learning Disabled and Autistic People - Pulp Friction Charity CIO",
           "etag": "\"5963-1798722677;br\"",
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.pulpfrictioncio.org.uk/",
+          "ms": 2845,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "pulpfrictioncio.org.uk",
+          "title": "Workplace Skills for Learning Disabled and Autistic People - Pulp Friction Charity CIO",
+          "etag": "\"6134-1798805754;br\"",
           "lastModified": null
         }
       ]
@@ -195297,7 +195295,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-31",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -195348,8 +195346,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC005006, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC005006 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -196721,7 +196719,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -196772,8 +196770,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC043934, last accounts to 30 Apr 2026",
+          "level": "amber",
+          "detail": "Charity number SC043934 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -200143,10 +200141,10 @@
     "rotherham-advocacy-partnerships": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1080025 is marked insolvent (register of 31 Dec 2026)"
+        "Proof: Charity 1080025 is marked insolvent (register of 1 Jan 2027)"
       ],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 40,
       "signals": [
@@ -200200,7 +200198,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1080025 is marked insolvent (register of 31 Dec 2026)",
+          "detail": "Charity 1080025 is marked insolvent (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -200215,21 +200213,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://rotherhamadvocacy.org.uk/",
-          "ms": 882,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "SpinChester Casino UK: Features, Games, Bonuses & Mobile",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -200424,26 +200407,39 @@
           "title": "SpinChester Casino UK: Features, Games, Bonuses & Mobile",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://rotherhamadvocacy.org.uk/",
+          "ms": 1067,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "SpinChester Casino UK: Features, Games, Bonuses & Mobile",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
     "rumbletums-kimberley-cio": {
-      "status": "Likely closed",
-      "reasons": [
-        "Web address not found on 3 of the last 7 checks"
-      ],
-      "since": "2026-12-26",
-      "lastChecked": "2026-12-31",
+      "status": "Looks active",
+      "reasons": [],
+      "since": "2027-01-01",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 83,
+      "score": 92,
       "signals": [
         {
           "key": "address",
           "label": "Web address",
           "weight": 15,
           "strength": "strong",
-          "level": "red",
-          "detail": "Web address not found on 3 of the last 7 checks",
+          "level": "amber",
+          "detail": "Web address not found on 2 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -200502,21 +200498,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://prod.rumbletums.org.uk/",
-          "ms": 2319,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Rumbletums Café - Community Café &amp; Training Project",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -200695,6 +200676,21 @@
           "httpStatus": 200,
           "finalUrl": "https://rumbletums.org.uk/",
           "ms": 1235,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Rumbletums Café - Community Café &amp; Training Project",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://rumbletums.org.uk/",
+          "ms": 1259,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -202449,7 +202445,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -202500,8 +202496,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC048188, last accounts to 30 Apr 2025",
+          "level": "amber",
+          "detail": "Charity number SC048188 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -202737,7 +202733,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -202788,8 +202784,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054110, last accounts to 30 Nov 2025",
+          "level": "amber",
+          "detail": "Charity number SC054110 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -203881,7 +203877,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-24",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -203950,19 +203946,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 178,
-          "error": "TLS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -204125,6 +204108,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 355,
+          "error": "TLS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 428,
           "error": "TLS",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -206704,7 +206700,7 @@
       "since": "2026-11-04",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -206755,8 +206751,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC024792, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC024792 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -210697,7 +210693,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -210748,8 +210744,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC052090, last accounts to 31 Dec 2025",
+          "level": "amber",
+          "detail": "Charity number SC052090 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -211848,7 +211844,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -211899,8 +211895,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC042513, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC042513 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -212988,7 +212984,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -213057,21 +213053,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": 503,
-          "finalUrl": "https://www.ssnc.org.uk/",
-          "ms": 9928,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -213244,6 +213225,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 20386,
+          "error": "Timeout",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 20818,
           "error": "Timeout",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -214401,7 +214395,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -214452,8 +214446,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC053588, last accounts to 31 Aug 2025",
+          "level": "amber",
+          "detail": "Charity number SC053588 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -215544,7 +215538,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -215613,21 +215607,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://steppingstoneslearning.org.uk/",
-          "ms": 1861,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -215812,6 +215791,21 @@
           "httpStatus": 200,
           "finalUrl": "https://steppingstoneslearning.org.uk/",
           "ms": 2627,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://steppingstoneslearning.org.uk/",
+          "ms": 2099,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -221547,7 +221541,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -221598,8 +221592,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC005964, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC005964 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -221833,7 +221827,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -221884,8 +221878,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC042972, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC042972 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -222118,7 +222112,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -222169,8 +222163,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC050669, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC050669 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -224131,7 +224125,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -224182,8 +224176,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC037374, last accounts to 31 Mar 2025",
+          "level": "amber",
+          "detail": "Charity number SC037374 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -224697,7 +224691,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -224748,8 +224742,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC039137, last accounts to 30 Nov 2025",
+          "level": "amber",
+          "detail": "Charity number SC039137 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -225547,12 +225541,14 @@
       ]
     },
     "the-c-r-u-m-b-s-project": {
-      "status": "Looks active",
-      "reasons": [],
-      "since": "2026-10-17",
-      "lastChecked": "2026-12-31",
+      "status": "Needs a check",
+      "reasons": [
+        "Website down on 3 of the last 7 checks"
+      ],
+      "since": "2027-01-01",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 92,
+      "score": 83,
       "signals": [
         {
           "key": "address",
@@ -225568,8 +225564,8 @@
           "label": "Website answers",
           "weight": 15,
           "strength": "weak",
-          "level": "amber",
-          "detail": "Website down on 2 of the last 7 checks",
+          "level": "red",
+          "detail": "Website down on 3 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -225619,21 +225615,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-11-23",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.crumbs.org.uk/",
-          "ms": 1157,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - The CRUMBS Project",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-11-26",
           "reachable": true,
@@ -225820,6 +225801,21 @@
           "httpStatus": 500,
           "finalUrl": "https://www.crumbs.org.uk/",
           "ms": 893,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": 500,
+          "finalUrl": "https://www.crumbs.org.uk/",
+          "ms": 487,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -227261,7 +227257,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -227330,22 +227326,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.elfrida.com/",
-          "ms": 404,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "The Elfrida Society - Home",
-          "etag": "\"e3e8-64ba3dfe93679\"",
-          "lastModified": "Wed, 25 Feb 2026 10:57:48 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -227540,6 +227520,22 @@
           "httpStatus": 304,
           "finalUrl": "https://www.elfrida.com/",
           "ms": 1491,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "The Elfrida Society - Home",
+          "etag": "\"e3e8-64ba3dfe93679\"",
+          "lastModified": "Wed, 25 Feb 2026 10:57:48 GMT",
+          "notModified": true
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.elfrida.com/",
+          "ms": 736,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -228986,7 +228982,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -229055,21 +229051,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.harington.org.uk/",
-          "ms": 1409,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Welcome | harington",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -229254,6 +229235,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.harington.org.uk/",
           "ms": 1202,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Welcome | harington",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.harington.org.uk/",
+          "ms": 1595,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -230990,7 +230986,7 @@
         "Proof: Removed from the charity register on 10 Dec 2026"
       ],
       "since": "2026-12-11",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": true,
       "score": 0,
       "signals": [
@@ -231060,22 +231056,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.themaldonpioneers.com/",
-          "ms": 106,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home | The Maldon Pioneers Association Registered Charity 295993",
-          "etag": "W/\"bfda34063cb32500d750b1e3446008f4\"",
-          "lastModified": null,
-          "notModified": true
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -231276,6 +231256,21 @@
           "etag": "W/\"ad322792512d5eb338331604e719d33a\"",
           "lastModified": null,
           "notModified": true
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.themaldonpioneers.com/",
+          "ms": 147,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home | The Maldon Pioneers Association Registered Charity 295993",
+          "etag": "W/\"3b358c3eb2de87fd91a544df57e91ce3\"",
+          "lastModified": null
         }
       ]
     },
@@ -235580,7 +235575,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -235631,8 +235626,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC030472, last accounts to 31 Dec 2025",
+          "level": "amber",
+          "detail": "Charity number SC030472 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -235865,7 +235860,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -235916,8 +235911,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC050056, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC050056 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -242174,7 +242169,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -242225,8 +242220,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC054779, last accounts to 30 Jun 2026",
+          "level": "amber",
+          "detail": "Charity number SC054779 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -243315,7 +243310,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-10-25",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -243384,19 +243379,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 20009,
-          "error": "Timeout",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -243559,6 +243541,19 @@
           "httpStatus": null,
           "finalUrl": null,
           "ms": 20070,
+          "error": "Timeout",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 20107,
           "error": "Timeout",
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -243859,7 +243854,7 @@
       "since": "2026-10-17",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -243910,8 +243905,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC037917, last accounts to 31 Oct 2025",
+          "level": "amber",
+          "detail": "Charity number SC037917 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -244427,9 +244422,9 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
-      "score": 92,
+      "score": 78,
       "signals": [
         {
           "key": "address",
@@ -244480,8 +244475,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC038072, last accounts to 31 Mar 2026",
+          "level": "amber",
+          "detail": "Charity number SC038072 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -244496,19 +244491,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-09",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 20312,
-          "error": "Timeout",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-10",
           "reachable": true,
@@ -244691,6 +244673,21 @@
           "httpStatus": 200,
           "finalUrl": "https://viascotland.org.uk/",
           "ms": 2992,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Values into Action Scotland- supporting people with autism and/or learning difficulties",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://viascotland.org.uk/",
+          "ms": 4617,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -248428,10 +248425,10 @@
     "windsor-and-maidenhead-starfish-swimming-club": {
       "status": "Needs a check",
       "reasons": [
-        "Website down on 4 of the last 7 checks"
+        "Website down on 5 of the last 7 checks"
       ],
       "since": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -248450,7 +248447,7 @@
           "weight": 15,
           "strength": "weak",
           "level": "red",
-          "detail": "Website down on 4 of the last 7 checks",
+          "detail": "Website down on 5 of the last 7 checks",
           "kind": "evidence"
         },
         {
@@ -248500,21 +248497,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-09",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://starfish-swimming.org.uk/",
-          "ms": 925,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Starfish Swimming Club | Windsor and Maidehead",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-10",
           "reachable": true,
@@ -248701,6 +248683,19 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 213,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -248708,7 +248703,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -248777,22 +248772,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.wonderfullymadegroup.co.uk/",
-          "ms": 5764,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Home - Wonderfully Made",
-          "etag": "\"61-1796350718;br\"",
-          "lastModified": null,
-          "notModified": true
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -248988,6 +248967,22 @@
           "title": "Home - Wonderfully Made",
           "etag": "\"83-1798547284;br\"",
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.wonderfullymadegroup.co.uk/",
+          "ms": 3049,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Home - Wonderfully Made",
+          "etag": "\"83-1798547284;br\"",
+          "lastModified": null,
+          "notModified": true
         }
       ]
     },
@@ -248995,7 +248990,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-10-17",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -249064,21 +249059,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.workingtogetherludlow.co.uk/",
-          "ms": 1318,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Working Together (Ludlow) – Established in 2002",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -249263,6 +249243,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.workingtogetherludlow.co.uk/",
           "ms": 2157,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Working Together (Ludlow) – Established in 2002",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.workingtogetherludlow.co.uk/",
+          "ms": 2334,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -249848,7 +249843,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-22",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 86,
       "signals": [
@@ -249902,7 +249897,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -249917,21 +249912,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 403,
-          "finalUrl": "https://www.clairspmpadhd.org/",
-          "ms": 665,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -250118,6 +250098,21 @@
           "httpStatus": 403,
           "finalUrl": "https://www.clairspmpadhd.org/",
           "ms": 130,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 403,
+          "finalUrl": "https://www.clairspmpadhd.org/",
+          "ms": 169,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -250420,7 +250415,7 @@
       "since": "2026-10-18",
       "lastChecked": "2026-12-30",
       "proven": false,
-      "score": 100,
+      "score": 86,
       "signals": [
         {
           "key": "address",
@@ -250471,8 +250466,8 @@
           "key": "register",
           "label": "Charity register",
           "weight": 25,
-          "level": "green",
-          "detail": "Registered charity SC055277, last accounts to never",
+          "level": "amber",
+          "detail": "Charity number SC055277 not found on the register (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -257553,10 +257548,11 @@
     "stepping-stone-2to": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1168937 is dissolved (register of 31 Dec 2026)"
+        "Website now goes to google.com",
+        "Proof: Charity 1168937 is dissolved (register of 1 Jan 2027)"
       ],
       "since": "2026-11-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": true,
       "score": 0,
       "signals": [
@@ -257601,8 +257597,8 @@
           "label": "Same address",
           "weight": 5,
           "strength": "weak",
-          "level": "green",
-          "detail": "Website stays at its own address",
+          "level": "red",
+          "detail": "Website now goes to google.com",
           "kind": "evidence"
         },
         {
@@ -257611,7 +257607,7 @@
           "weight": 25,
           "level": "red",
           "provesClosure": true,
-          "detail": "Charity 1168937 is dissolved (register of 31 Dec 2026)",
+          "detail": "Charity 1168937 is dissolved (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -257626,21 +257622,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 429,
-          "finalUrl": "https://www.google.com/sorry/index?continue=https://steppingstone2to.blogspot.com/&q=EgSsrn8UGJ7alNkGIi3SXYZ1O4CCQhjgxclnpRgghdigolCZPUoQ7OnbLidwSzDEQCAqnUgbtNJEUlwyAnJSWgFDYJzxrZqdgqXJOQ",
-          "ms": 282,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "google.com",
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -257835,6 +257816,21 @@
           "title": "Stepping Stone2to",
           "etag": "W/\"534ea6403e550c623700d3a76114acc2bc8baf241d531aa4ad0c08e2ab67583a\"",
           "lastModified": "Sat, 31 Aug 2024 13:21:35 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 429,
+          "finalUrl": "https://www.google.com/sorry/index?continue=https://steppingstone2to.blogspot.com/&q=EgSslUH6GMD_3tkGIi30u3Izt0BYg1lGn07oqt0FfSYChA5fsVTL0JCQ2X21KVshmrKVjBcfEwGdQu0yAnJSWgFDYM--6NOanMOW_gE",
+          "ms": 536,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "google.com",
+          "title": null,
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -258191,7 +258187,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -259275,7 +259271,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-24",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -259344,21 +259340,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": 404,
-          "finalUrl": "https://staffs-autism.co.uk/",
-          "ms": 657,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -259545,6 +259526,21 @@
           "httpStatus": 404,
           "finalUrl": "https://staffs-autism.co.uk/",
           "ms": 1003,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": 404,
+          "finalUrl": "https://staffs-autism.co.uk/",
+          "ms": 704,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -261043,7 +261039,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "amber",
-          "detail": "Accounts overdue: \"Submission Double Default\" (register of 31 Dec 2026)",
+          "detail": "Accounts overdue: \"Submission Double Default\" (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -261280,7 +261276,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-11-27",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -261349,19 +261345,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 79,
-          "error": "Network",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -261530,6 +261513,19 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 232,
+          "error": "Network",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -261539,7 +261535,7 @@
         "Web address not found on 7 of the last 7 checks"
       ],
       "since": "2026-12-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -261593,7 +261589,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "green",
-          "detail": "Registered charity 1182903, last accounts to 31 Mar 2025",
+          "detail": "Registered charity 1182903, last accounts to 31 Mar 2026",
           "kind": "proof",
           "strength": "strong"
         },
@@ -261608,19 +261604,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": false,
-          "httpStatus": null,
-          "finalUrl": null,
-          "ms": 34,
-          "error": "DNS",
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null
-        },
         {
           "date": "2026-12-19",
           "reachable": false,
@@ -261789,6 +261772,19 @@
           "parkedPhrases": [],
           "movedTo": null,
           "title": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": null,
+          "finalUrl": null,
+          "ms": 56,
+          "error": "DNS",
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null
         }
       ]
     },
@@ -261796,7 +261792,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-11-27",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 92,
       "signals": [
@@ -261865,21 +261861,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-05",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.headwaynorthumberland.co.uk/",
-          "ms": 872,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Parking Landing",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-06",
           "reachable": true,
@@ -262072,6 +262053,22 @@
           "title": "Headway Northumberland | Life after brain injury",
           "etag": "W/\"c635e74ad32fd467110a11d6404a2761\"",
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 304,
+          "finalUrl": "https://www.headwaynorthumberland.co.uk/",
+          "ms": 265,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Headway Northumberland | Life after brain injury",
+          "etag": "\"c635e74ad32fd467110a11d6404a2761\"",
+          "lastModified": null,
+          "notModified": true
         }
       ]
     },
@@ -262651,7 +262648,7 @@
         "Website down on 7 of the last 7 checks"
       ],
       "since": "2026-12-26",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 83,
       "signals": [
@@ -262720,21 +262717,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-16",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.asaac.uk/",
-          "ms": 524,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Non GamStop Casinos (2026) Casinos Not on GamStop",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-17",
           "reachable": true,
@@ -262929,6 +262911,21 @@
           "title": null,
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": 404,
+          "finalUrl": "https://www.asaac.uk/",
+          "ms": 672,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -262936,7 +262933,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-03",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -263005,21 +263002,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-07",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://itsoliviasworld.com/",
-          "ms": 57,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "Olivia&#039;s World &#8211; Advocating for autism awareness and promoting diversity through education, collaboration, and authentic storytelling.",
-          "etag": null,
-          "lastModified": "Mon, 07 Dec 2026 12:44:36 GMT"
-        },
         {
           "date": "2026-12-08",
           "reachable": true,
@@ -263215,6 +263197,21 @@
           "title": "Olivia&#039;s World &#8211; Advocating for autism awareness and promoting diversity through education, collaboration, and authentic storytelling.",
           "etag": null,
           "lastModified": "Tue, 29 Dec 2026 15:04:37 GMT"
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://itsoliviasworld.com/",
+          "ms": 176,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Olivia&#039;s World &#8211; Advocating for autism awareness and promoting diversity through education, collaboration, and authentic storytelling.",
+          "etag": null,
+          "lastModified": "Fri, 01 Jan 2027 03:22:37 GMT"
         }
       ]
     },
@@ -263507,7 +263504,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-09",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -263576,21 +263573,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-11",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.naplic.org.uk/",
-          "ms": 593,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": "NAPLIC | NAPLIC",
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-12",
           "reachable": true,
@@ -263785,6 +263767,21 @@
           "title": "NAPLIC | NAPLIC",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.naplic.org.uk/",
+          "ms": 491,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "NAPLIC | NAPLIC",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -263794,7 +263791,7 @@
         "Website now goes to b-aas.org.uk"
       ],
       "since": "2026-12-21",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 94,
       "signals": [
@@ -263863,22 +263860,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-18",
-          "reachable": true,
-          "httpStatus": 304,
-          "finalUrl": "https://www.b-aas.org.uk/",
-          "ms": 2606,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": "b-aas.org.uk",
-          "title": "Home | BAAS, Befriending &amp; Adult Autism Support",
-          "etag": null,
-          "lastModified": "Mon, 07 Dec 2026 16:43:52 GMT",
-          "notModified": true
-        },
         {
           "date": "2026-12-19",
           "reachable": true,
@@ -264067,6 +264048,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.b-aas.org.uk/",
           "ms": 1412,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": "b-aas.org.uk",
+          "title": "Home | BAAS, Befriending &amp; Adult Autism Support",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.b-aas.org.uk/",
+          "ms": 1022,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -264652,7 +264648,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-16",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -264721,21 +264717,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-12-16",
-          "reachable": true,
-          "httpStatus": 200,
-          "finalUrl": "https://www.afso.org.uk/",
-          "ms": 1016,
-          "error": null,
-          "robotsBlocked": false,
-          "closedPhrases": [],
-          "parkedPhrases": [],
-          "movedTo": null,
-          "title": null,
-          "etag": null,
-          "lastModified": null
-        },
         {
           "date": "2026-12-17",
           "reachable": true,
@@ -264930,6 +264911,21 @@
           "title": null,
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.afso.org.uk/",
+          "ms": 514,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": null,
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
@@ -264937,7 +264933,7 @@
       "status": "Looks active",
       "reasons": [],
       "since": "2026-12-25",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 100,
       "signals": [
@@ -265110,16 +265106,31 @@
           "title": "Patrick Spins Casino UK | Official Site, Games and Bonuses",
           "etag": null,
           "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.thehivehalifax.org.uk/",
+          "ms": 419,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "Patrick Spins Casino UK | Official Site, Games and Bonuses",
+          "etag": null,
+          "lastModified": null
         }
       ]
     },
     "next-steps-development": {
       "status": "Likely closed",
       "reasons": [
-        "Proof: Charity 1182222 is marked insolvent (register of 31 Dec 2026)"
+        "Proof: Charity 1182222 is marked insolvent (register of 1 Jan 2027)"
       ],
       "since": "2026-12-26",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "proven": false,
       "score": 40,
       "signals": [
@@ -265173,7 +265184,7 @@
           "label": "Charity register",
           "weight": 25,
           "level": "red",
-          "detail": "Charity 1182222 is marked insolvent (register of 31 Dec 2026)",
+          "detail": "Charity 1182222 is marked insolvent (register of 1 Jan 2027)",
           "kind": "proof",
           "strength": "strong"
         },
@@ -265269,6 +265280,21 @@
           "httpStatus": 200,
           "finalUrl": "https://www.nextstepsdev.co.uk/",
           "ms": 380,
+          "error": null,
+          "robotsBlocked": false,
+          "closedPhrases": [],
+          "parkedPhrases": [],
+          "movedTo": null,
+          "title": "DailyLuck Casino UK, Games and Bonuses",
+          "etag": null,
+          "lastModified": null
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "finalUrl": "https://www.nextstepsdev.co.uk/",
+          "ms": 160,
           "error": null,
           "robotsBlocked": false,
           "closedPhrases": [],
@@ -267039,7 +267065,7 @@
       "disallowAll": false
     },
     "www.cfpd.org.uk": {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "disallowAll": false
     },
     "www.croydonmencap.org.uk": {
@@ -268227,7 +268253,7 @@
       "disallowAll": false
     },
     "www.ssnc.org.uk": {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "disallowAll": false
     },
     "www.stagebeyond.com": {
@@ -268939,7 +268965,7 @@
       "disallowAll": false
     },
     "www.asaac.uk": {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "disallowAll": false
     },
     "www.itsoliviasworld.com": {
@@ -268967,7 +268993,7 @@
       "disallowAll": false
     },
     "www.afso.org.uk": {
-      "date": "2026-12-24",
+      "date": "2027-01-01",
       "disallowAll": false
     },
     "www.headway-nw.org.uk": {
